@@ -105,8 +105,29 @@ main {
   color: var(--ink);
 }
 .site-footer .heart {
+  display: inline-block;
   color: var(--accent);
-  font-weight: 700;
+  font-size: 1.15em;
+  line-height: 1;
+}
+.site-footer:hover .heart {
+  animation: heartbeat 900ms var(--ease-out) infinite;
+}
+@keyframes heartbeat {
+  0%,
+  60%,
+  100% {
+    transform: scale(1);
+  }
+  15%,
+  40% {
+    transform: scale(1.25);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-footer:hover .heart {
+    animation: none;
+  }
 }
 
 /* Stage */
