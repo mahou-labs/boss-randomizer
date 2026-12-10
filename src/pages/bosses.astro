@@ -1,0 +1,37 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+  title="Bosses · Boss Rush Randomizer"
+  description="Browse every boss and keep the ones you don't want out of your rushes."
+  tab="bosses"
+>
+  <div class="panel-head">
+    <div>
+      <h1 class="page-title">Bosses</h1>
+      <p class="page-sub">
+        Click a boss to keep it out of your rushes. <span id="pool-summary"></span>.
+      </p>
+    </div>
+    <div class="toolbar">
+      <input
+        type="search"
+        id="pool-search"
+        class="search"
+        placeholder="Search bosses or games"
+        aria-label="Search bosses or games"
+      />
+      <select id="pool-game" class="select" aria-label="Filter by game">
+        <option value="">All games</option>
+      </select>
+      <button type="button" class="ghost small" id="pool-clear">Include all</button>
+    </div>
+  </div>
+  <ul class="pool" id="pool"></ul>
+  <p class="pool-empty" id="pool-empty" hidden>No bosses match.</p>
+
+  <script>
+    import "../scripts/pool";
+  </script>
+</Layout>

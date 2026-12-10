@@ -2,7 +2,9 @@
 
 Roll a random boss rush from bosses across many games. Pick which games are in the pool, how many bosses to fight, and mark each one beaten as you go.
 
-The site is fully static. Settings and progress stay in the browser's local storage, and the current rush lives in the URL hash, so a copied link reproduces it.
+The site is fully static, with three pages: `/` rolls and tracks the rush, `/games/` turns games on and off, and `/bosses/` browses the pool and excludes single bosses. Tabs switch with native cross-document view transitions, so there is no client router.
+
+Settings and progress stay in the browser's local storage, and the current rush lives in the URL hash, so a copied link reproduces it.
 
 ## Boss data
 

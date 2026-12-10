@@ -1,0 +1,25 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+  title="Games · Boss Rush Randomizer"
+  description="Choose which games' bosses can show up in your boss rush."
+  tab="games"
+>
+  <div class="panel-head">
+    <div>
+      <h1 class="page-title">Games</h1>
+      <p class="page-sub" id="games-summary"></p>
+    </div>
+    <div class="panel-actions">
+      <button type="button" class="ghost small" id="games-all">All on</button>
+      <button type="button" class="ghost small" id="games-none">All off</button>
+    </div>
+  </div>
+  <ul class="games" id="games"></ul>
+
+  <script>
+    import "../scripts/games";
+  </script>
+</Layout>

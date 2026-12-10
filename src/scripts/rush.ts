@@ -1,29 +1,33 @@
-import raw from "../data/bosses.json";
 import {
   type Boss,
   type Run,
-  type Settings,
   MAX_COUNT,
   MIN_COUNT,
   clampCount,
   decodeRunHash,
   encodeRunHash,
-  gamesOf,
   maxRushSize,
-  parseBosses,
   parseRun,
-  parseSettings,
   pickRush,
-  poolFor,
   rerollOne,
 } from "../lib/bosses";
+import {
+  BOSSES,
+  BY_ID,
+  GAMES,
+  currentPool,
+  loadedImages,
+  onSettings,
+  paintArt,
+  preload,
+  readJson,
+  reducedMotion,
+  settings,
+  showToast,
+  updateSettings,
+} from "./store";
 
-const BOSSES = parseBosses(raw);
-const BY_ID = new Map(BOSSES.map((b) => [b.id, b]));
-const GAMES = gamesOf(BOSSES);
-const SETTINGS_KEY = "boss-rush:settings";
 const RUN_KEY = "boss-rush:run";
-const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const ui = {
@@ -41,29 +45,14 @@ const ui = {
   onePerGame: $<HTMLInputElement>("one-per-game"),
   share: $<HTMLButtonElement>("share"),
   reset: $<HTMLButtonElement>("reset"),
-  games: $<HTMLUListElement>("games"),
-  gamesAll: $<HTMLButtonElement>("games-all"),
-  gamesNone: $<HTMLButtonElement>("games-none"),
-  pool: $<HTMLUListElement>("pool"),
-  search: $<HTMLInputElement>("pool-search"),
-  toast: $("toast"),
 };
 
-// ---------- state ----------
+// ---------- run state ----------
 
 type Phase = "idle" | "rolling" | "ready";
 
-let settings: Settings = parseSettings(readJson(SETTINGS_KEY), BOSSES);
 let run: Run | undefined = initialRun();
 let phase: Phase = run ? "ready" : "idle";
-
-function readJson(key: string): unknown {
-  try {
-    return JSON.parse(localStorage.getItem(key) ?? "null");
-  } catch {
-    return null;
-  }
-}
 
 function initialRun(): Run | undefined {
   const stored = parseRun(readJson(RUN_KEY), BOSSES);
@@ -71,10 +60,6 @@ function initialRun(): Run | undefined {
   if (!shared) return stored;
   const sameRush = stored && stored.bossIds.join() === shared.bossIds.join();
   return sameRush ? stored : shared;
-}
-
-function saveSettings() {
-  localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
 }
 
 function saveRun() {
@@ -87,68 +72,7 @@ function saveRun() {
   }
 }
 
-function currentPool(): Boss[] {
-  return poolFor(BOSSES, settings);
-}
-
-// ---------- art ----------
-
-function hueOf(text: string): number {
-  let h = 0;
-  for (const ch of text) h = (h * 31 + ch.charCodeAt(0)) % 360;
-  return h;
-}
-
-function initials(name: string): string {
-  return name
-    .split(/[\s,]+/)
-    .filter((w) => /^[A-Za-z0-9]/.test(w))
-    .slice(0, 2)
-    .map((w) => w[0].toUpperCase())
-    .join("");
-}
-
-const loadedImages = new Set<string>();
-
-function preload(url: string): Promise<void> {
-  if (loadedImages.has(url)) return Promise.resolve();
-  return new Promise((resolve) => {
-    const img = new Image();
-    img.onload = () => {
-      loadedImages.add(url);
-      resolve();
-    };
-    img.onerror = () => resolve();
-    img.src = url;
-  });
-}
-
-/** Renders a boss portrait into `frame`, falling back to a colored monogram. */
-function paintArt(frame: HTMLElement, boss: Boss, lazy = false) {
-  frame.querySelector(".art, .fallback")?.remove();
-  const fallback = () => {
-    const div = document.createElement("div");
-    div.className = "fallback";
-    div.style.setProperty("--hue", String(hueOf(boss.game)));
-    div.textContent = initials(boss.name);
-    return div;
-  };
-  if (!boss.image) {
-    frame.prepend(fallback());
-    return;
-  }
-  const img = document.createElement("img");
-  img.className = "art";
-  img.alt = "";
-  img.decoding = "async";
-  if (lazy) img.loading = "lazy";
-  img.onerror = () => img.replaceWith(fallback());
-  img.onload = () => loadedImages.add(img.src);
-  img.src = boss.image;
-  frame.prepend(img);
-}
-
-// ---------- rush cards ----------
+// ---------- cards ----------
 
 type CardState = "rolling" | "pending" | "beaten";
 
@@ -172,12 +96,16 @@ function cardAt(index: number): HTMLElement {
   return ui.rush.children[index].querySelector(".card") as HTMLElement;
 }
 
+function frameAt(index: number): HTMLElement {
+  return cardAt(index).querySelector(".card-frame") as HTMLElement;
+}
+
 function setCard(index: number, boss: Boss, state: CardState) {
   const card = cardAt(index);
   card.dataset.state = state;
   if (card.dataset.boss !== boss.id) {
     card.dataset.boss = boss.id;
-    paintArt(card.querySelector(".card-frame") as HTMLElement, boss);
+    paintArt(frameAt(index), boss);
   }
   const name = card.querySelector(".card-name") as HTMLElement;
   const game = card.querySelector(".card-game") as HTMLElement;
@@ -219,8 +147,9 @@ async function rollCard(index: number, final: Boss, pool: Boss[], duration: numb
       const t = (performance.now() - start) / duration;
       if (t >= 1) break;
       let next = choices[Math.floor(Math.random() * choices.length)];
-      if (next === last && choices.length > 1)
+      if (next === last && choices.length > 1) {
         next = choices[(choices.indexOf(next) + 1) % choices.length];
+      }
       last = next;
       setCard(index, next, "rolling");
       await sleep(45 + 260 * t ** 3);
@@ -228,19 +157,14 @@ async function rollCard(index: number, final: Boss, pool: Boss[], duration: numb
   }
   await Promise.race([ready, sleep(1500)]);
   setCard(index, final, "pending");
-  cardAt(index)
-    .querySelector(".card-frame")!
-    .animate(
-      [
-        { transform: "scale(0.92)" },
-        { transform: "scale(1.05)", offset: 0.6 },
-        { transform: "none" },
-      ],
-      {
-        duration: reducedMotion.matches ? 0 : 500,
-        easing: "cubic-bezier(0.34, 1.56, 0.64, 1)",
-      },
-    );
+  frameAt(index).animate(
+    [
+      { transform: "scale(0.92)" },
+      { transform: "scale(1.05)", offset: 0.6 },
+      { transform: "none" },
+    ],
+    { duration: reducedMotion.matches ? 0 : 500, easing: "cubic-bezier(0.34, 1.56, 0.64, 1)" },
+  );
 }
 
 async function spin() {
@@ -295,23 +219,22 @@ async function rerollSlot(index: number) {
 function toggleBeaten(index: number) {
   if (phase !== "ready" || !run) return;
   run.beaten[index] = !run.beaten[index];
-  const boss = BY_ID.get(run.bossIds[index])!;
-  setCard(index, boss, run.beaten[index] ? "beaten" : "pending");
+  setCard(index, BY_ID.get(run.bossIds[index])!, run.beaten[index] ? "beaten" : "pending");
   if (run.beaten[index] && !reducedMotion.matches) {
-    cardAt(index)
-      .querySelector(".card-frame")!
-      .animate(
-        [
-          { boxShadow: "0 0 0 0 rgb(48 164 108 / 0.7)" },
-          { boxShadow: "0 0 0 18px rgb(48 164 108 / 0)" },
-        ],
-        { duration: 500, easing: "ease-out" },
-      );
+    frameAt(index).animate(
+      [
+        { boxShadow: "0 0 0 0 rgb(48 164 108 / 0.7)" },
+        { boxShadow: "0 0 0 18px rgb(48 164 108 / 0)" },
+      ],
+      { duration: 500, easing: "ease-out" },
+    );
   }
   saveRun();
   render();
   if (run.beaten.every(Boolean)) showToast("Boss rush complete. GG!");
 }
+
+// ---------- events ----------
 
 ui.rush.addEventListener("click", (e) => {
   const target = e.target as HTMLElement;
@@ -329,87 +252,6 @@ ui.rush.addEventListener("keydown", (e) => {
   toggleBeaten([...ui.rush.children].indexOf(card.parentElement!));
 });
 
-// ---------- settings panels ----------
-
-function renderGames() {
-  const counts = new Map<string, number>();
-  for (const b of BOSSES) counts.set(b.game, (counts.get(b.game) ?? 0) + 1);
-  ui.games.replaceChildren(
-    ...GAMES.map((game) => {
-      const li = document.createElement("li");
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "game";
-      btn.dataset.game = game;
-      btn.style.setProperty("--hue", String(hueOf(game)));
-      btn.append(game, " ");
-      const small = document.createElement("small");
-      small.textContent = String(counts.get(game));
-      btn.append(small);
-      li.append(btn);
-      return li;
-    }),
-  );
-}
-
-function renderPool() {
-  ui.pool.replaceChildren(
-    ...BOSSES.map((boss) => {
-      const li = document.createElement("li");
-      li.dataset.id = boss.id;
-      li.dataset.game = boss.game;
-      li.dataset.search = `${boss.name} ${boss.game}`.toLowerCase();
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "pool-item";
-      btn.title = `Exclude ${boss.name}`;
-      const thumb = document.createElement("div");
-      thumb.className = "pool-thumb";
-      paintArt(thumb, boss, true);
-      const meta = document.createElement("div");
-      meta.className = "pool-meta";
-      const name = document.createElement("strong");
-      name.textContent = boss.name;
-      const game = document.createElement("span");
-      game.textContent = boss.game;
-      meta.append(name, game);
-      btn.append(thumb, meta);
-      li.append(btn);
-      return li;
-    }),
-  );
-}
-
-ui.games.addEventListener("click", (e) => {
-  const btn = (e.target as HTMLElement).closest<HTMLButtonElement>(".game");
-  if (!btn) return;
-  const game = btn.dataset.game!;
-  const off = new Set(settings.disabledGames);
-  if (off.has(game)) off.delete(game);
-  else off.add(game);
-  updateSettings({ disabledGames: [...off] });
-});
-
-ui.gamesAll.addEventListener("click", () => updateSettings({ disabledGames: [] }));
-ui.gamesNone.addEventListener("click", () => updateSettings({ disabledGames: [...GAMES] }));
-
-ui.pool.addEventListener("click", (e) => {
-  const li = (e.target as HTMLElement).closest<HTMLLIElement>("li[data-id]");
-  if (!li) return;
-  const id = li.dataset.id!;
-  const excluded = new Set(settings.excludedBosses);
-  if (excluded.has(id)) excluded.delete(id);
-  else excluded.add(id);
-  updateSettings({ excludedBosses: [...excluded] });
-});
-
-ui.search.addEventListener("input", () => {
-  const q = ui.search.value.trim().toLowerCase();
-  for (const li of ui.pool.children as HTMLCollectionOf<HTMLLIElement>) {
-    li.hidden = q !== "" && !li.dataset.search!.includes(q);
-  }
-});
-
 ui.countDown.addEventListener("click", () =>
   updateSettings({ count: clampCount(settings.count - 1) }),
 );
@@ -419,15 +261,6 @@ ui.countUp.addEventListener("click", () =>
 ui.onePerGame.addEventListener("change", () =>
   updateSettings({ onePerGame: ui.onePerGame.checked }),
 );
-
-function updateSettings(patch: Partial<Settings>) {
-  settings = { ...settings, ...patch };
-  saveSettings();
-  render();
-}
-
-// ---------- secondary actions ----------
-
 ui.spin.addEventListener("click", () => void spin());
 
 ui.share.addEventListener("click", async () => {
@@ -457,42 +290,20 @@ ui.reset.addEventListener("click", () => {
 });
 
 document.addEventListener("keydown", (e) => {
-  const typing = (e.target as HTMLElement).closest("input, textarea, button, [role=button]");
-  if (e.code === "Space" && !typing && !e.repeat) {
+  const busy = (e.target as HTMLElement).closest("input, textarea, button, a, [role=button]");
+  if (e.code === "Space" && !busy && !e.repeat) {
     e.preventDefault();
     void spin();
   }
 });
 
-let toastTimer: ReturnType<typeof setTimeout> | undefined;
-function showToast(message: string, actionLabel?: string, action?: () => void) {
-  ui.toast.replaceChildren(message);
-  if (actionLabel && action) {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "toast-action";
-    btn.textContent = actionLabel;
-    btn.onclick = () => {
-      action();
-      ui.toast.classList.remove("show");
-    };
-    ui.toast.append(btn);
-  }
-  ui.toast.classList.add("show");
-  clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => ui.toast.classList.remove("show"), actionLabel ? 6000 : 3000);
-}
-
 // ---------- render ----------
 
 function render() {
   const pool = currentPool();
-  const off = new Set(settings.disabledGames);
-  const excluded = new Set(settings.excludedBosses);
   const rolling = phase === "rolling";
-
-  const enabledGames = GAMES.length - off.size;
-  ui.poolStats.textContent = `${pool.length} of ${BOSSES.length} bosses in the pool, from ${enabledGames} of ${GAMES.length} games`;
+  const enabledGames = GAMES.length - settings.disabledGames.length;
+  ui.poolStats.textContent = `${pool.length} bosses from ${enabledGames} of ${GAMES.length} games`;
 
   ui.count.value = String(settings.count);
   ui.countDown.disabled = settings.count <= MIN_COUNT;
@@ -515,23 +326,10 @@ function render() {
   ui.progressFill.style.width = total ? `${(beaten / total) * 100}%` : "0";
   ui.progressText.textContent =
     total && beaten === total ? "Rush complete!" : `${beaten} / ${total} beaten`;
-
-  for (const btn of ui.games.querySelectorAll<HTMLButtonElement>(".game")) {
-    btn.setAttribute("aria-pressed", String(!off.has(btn.dataset.game!)));
-  }
-  for (const li of ui.pool.children as HTMLCollectionOf<HTMLLIElement>) {
-    li.toggleAttribute("data-off", off.has(li.dataset.game!));
-    const isExcluded = excluded.has(li.dataset.id!);
-    const btn = li.firstElementChild as HTMLButtonElement;
-    btn.setAttribute("aria-pressed", String(isExcluded));
-    btn.title = `${isExcluded ? "Include" : "Exclude"} ${li.querySelector("strong")!.textContent}`;
-  }
 }
 
-renderGames();
-renderPool();
 renderRun();
-render();
+onSettings(render);
 if (run) saveRun();
 
 // Warm a handful of portraits so the first spin flickers through real art.

@@ -1,9 +1,17 @@
 ---
+import "../styles/app.css";
+
 interface Props {
   title: string;
   description: string;
+  tab: "rush" | "games" | "bosses";
 }
-const { title, description } = Astro.props;
+const { title, description, tab } = Astro.props;
+const tabs = [
+  { id: "rush", href: "/", label: "Rush", count: undefined },
+  { id: "games", href: "/games/", label: "Games", count: "tab-games-count" },
+  { id: "bosses", href: "/bosses/", label: "Bosses", count: "tab-bosses-count" },
+] as const;
 ---
 
 <!doctype html>
@@ -19,7 +27,23 @@ const { title, description } = Astro.props;
     <title>{title}</title>
   </head>
   <body>
-    <slot />
+    <header class="top">
+      <a class="brand" href="/">Boss Rush <span>Randomizer</span></a>
+      <nav class="tabs" aria-label="Sections">
+        {
+          tabs.map((t) => (
+            <a href={t.href} data-tab={t.id} aria-current={t.id === tab ? "page" : undefined}>
+              {t.label}
+              {t.count && <small id={t.count} />}
+            </a>
+          ))
+        }
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
   </body>
 </html>
 
