@@ -101,6 +101,15 @@ main {
   color: var(--ink-2);
   text-underline-offset: 3px;
 }
+.footer-sep {
+  margin: 0 8px;
+}
+.site-footer .footer-source {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  vertical-align: bottom;
+}
 .site-footer a:hover {
   color: var(--ink);
 }
