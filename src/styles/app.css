@@ -104,28 +104,28 @@ main {
 .site-footer a:hover {
   color: var(--ink);
 }
-.site-footer .heart {
+.site-footer .footer-icon {
   display: inline-block;
-  color: var(--accent);
   font-size: 1.15em;
   line-height: 1;
 }
-.site-footer:hover .heart {
-  animation: heartbeat 900ms var(--ease-out) infinite;
+.site-footer:hover .footer-icon {
+  animation: wiggle 700ms var(--ease-out) infinite;
 }
-@keyframes heartbeat {
+@keyframes wiggle {
   0%,
-  60%,
   100% {
-    transform: scale(1);
+    transform: rotate(0);
   }
-  15%,
-  40% {
-    transform: scale(1.25);
+  25% {
+    transform: rotate(-12deg);
+  }
+  75% {
+    transform: rotate(12deg);
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .site-footer:hover .heart {
+  .site-footer:hover .footer-icon {
     animation: none;
   }
 }
