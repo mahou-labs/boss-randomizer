@@ -6,7 +6,6 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "deploy": "cf deploy ./dist",
     "astro": "astro",
     "prepare": "vp config"
   },
