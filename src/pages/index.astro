@@ -203,31 +203,6 @@ import { DEFAULT_SETTINGS } from "../lib/bosses";
   .card[data-state="rolling"] .card-frame {
     border-color: var(--line);
   }
-  .card.landed .card-frame {
-    animation: land 0.5s var(--spring);
-  }
-  @keyframes land {
-    0% {
-      transform: scale(0.92);
-    }
-    60% {
-      transform: scale(1.05);
-    }
-    100% {
-      transform: scale(1);
-    }
-  }
-  .card[data-state="beaten"].just-beaten .card-frame {
-    animation: beat 0.5s var(--spring);
-  }
-  @keyframes beat {
-    0% {
-      box-shadow: 0 0 0 0 rgb(48 164 108 / 0.7);
-    }
-    100% {
-      box-shadow: 0 0 0 18px rgb(48 164 108 / 0);
-    }
-  }
 
   .art {
     position: absolute;

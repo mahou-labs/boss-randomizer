@@ -230,10 +230,19 @@ async function rollCard(index: number, final: Boss, pool: Boss[], duration: numb
   }
   await Promise.race([ready, sleep(1500)]);
   setCard(index, final, "pending");
-  const card = cardAt(index);
-  card.classList.remove("landed");
-  card.offsetWidth;
-  card.classList.add("landed");
+  cardAt(index)
+    .querySelector(".card-frame")!
+    .animate(
+      [
+        { transform: "scale(0.92)" },
+        { transform: "scale(1.05)", offset: 0.6 },
+        { transform: "none" },
+      ],
+      {
+        duration: reducedMotion.matches ? 0 : 500,
+        easing: "cubic-bezier(0.34, 1.56, 0.64, 1)",
+      },
+    );
 }
 
 async function spin() {
@@ -290,8 +299,17 @@ function toggleBeaten(index: number) {
   run.beaten[index] = !run.beaten[index];
   const boss = BY_ID.get(run.bossIds[index])!;
   setCard(index, boss, run.beaten[index] ? "beaten" : "pending");
-  const card = cardAt(index);
-  card.classList.toggle("just-beaten", run.beaten[index]);
+  if (run.beaten[index] && !reducedMotion.matches) {
+    cardAt(index)
+      .querySelector(".card-frame")!
+      .animate(
+        [
+          { boxShadow: "0 0 0 0 rgb(48 164 108 / 0.7)" },
+          { boxShadow: "0 0 0 18px rgb(48 164 108 / 0)" },
+        ],
+        { duration: 500, easing: "ease-out" },
+      );
+  }
   saveRun();
   render();
   if (run.beaten.every(Boolean)) showToast("Boss rush complete. GG!");
