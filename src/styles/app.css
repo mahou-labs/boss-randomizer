@@ -198,7 +198,6 @@ main {
 }
 
 .card {
-  --card-w: clamp(140px, 15vw, 210px);
   width: var(--card-w);
   display: flex;
   flex-direction: column;
@@ -807,6 +806,65 @@ main {
   transform: translate(-50%, 0);
 }
 
+/* Desktop Rush page: one screen tall, every block in a fixed slot so nothing
+   moves when the cards land or the progress bar appears. */
+@media (min-width: 641px) {
+  main:has(.rush-page) {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 16px;
+  }
+  .rush-page {
+    flex: 1;
+    justify-content: center;
+    gap: 32px;
+  }
+  .rush-page .stage {
+    min-height: 0;
+    gap: 24px;
+    padding: 0;
+  }
+  .rush-page .controls {
+    padding: 0;
+  }
+  /* Wide enough for the longest label, so the row never reflows mid-spin. */
+  .rush-page .spin {
+    min-width: 17em;
+    justify-content: center;
+  }
+  .progress[hidden] {
+    display: flex;
+    visibility: hidden;
+  }
+  .rush-area {
+    display: grid;
+    width: 100%;
+  }
+  .rush-area > * {
+    grid-area: 1 / 1;
+  }
+  .rush-area .hint {
+    place-self: center;
+  }
+  .rush {
+    /* Fits the card to the window height: 560px is everything else on the page. */
+    --card-w: clamp(120px, min(15vw, (100dvh - 560px) * 0.75), 210px);
+    min-height: calc(var(--card-w) * 4 / 3 + 128px);
+    box-sizing: border-box;
+  }
+  .rush:empty {
+    display: flex;
+  }
+  .card-name,
+  .card-game {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+  }
+}
+
 @media (max-width: 640px) {
   .slot + .slot::before {
     content: none;
@@ -837,9 +895,6 @@ main {
   .rush > .slot:first-child,
   .rush > .slot:last-child {
     margin: 0;
-  }
-  .card {
-    --card-w: calc(50vw - 32px);
   }
   .spin {
     width: 100%;

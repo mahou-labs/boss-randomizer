@@ -115,6 +115,7 @@ function setCard(index: number, boss: Boss, state: CardState) {
     card.removeAttribute("aria-label");
   } else {
     name.textContent = boss.name;
+    card.title = `${boss.name} · ${boss.game}`;
     game.textContent = boss.game;
     card.setAttribute("aria-pressed", String(state === "beaten"));
     card.setAttribute(
