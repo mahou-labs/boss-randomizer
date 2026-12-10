@@ -101,6 +101,10 @@ main {
   color: var(--ink-2);
   text-underline-offset: 3px;
 }
+.footer-credit {
+  margin: 6px 0 0;
+  font-size: 12px;
+}
 .footer-sep {
   margin: 0 8px;
 }
@@ -339,6 +343,15 @@ main {
   color: var(--ink-2);
   font-size: 14px;
   margin-top: -6px;
+}
+.card-wiki {
+  color: var(--ink-3);
+  font-size: 12px;
+  margin-top: -6px;
+  text-underline-offset: 3px;
+}
+.card-wiki:hover {
+  color: var(--ink);
 }
 
 .progress {
@@ -778,8 +791,41 @@ main {
   opacity: 0.15;
   filter: grayscale(1);
 }
+.pool li {
+  position: relative;
+}
 .pool li[hidden] {
   display: none;
+}
+.pool-wiki {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgb(255 255 255 / 0.15);
+  background: rgb(13 13 16 / 0.75);
+  color: var(--ink-2);
+  font-size: 14px;
+  text-decoration: none;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.pool li:hover .pool-wiki,
+.pool-wiki:focus-visible {
+  opacity: 1;
+}
+.pool-wiki:hover {
+  color: var(--ink);
+  background: var(--accent);
+}
+@media (hover: none) {
+  .pool-wiki {
+    opacity: 1;
+  }
 }
 
 .toast {

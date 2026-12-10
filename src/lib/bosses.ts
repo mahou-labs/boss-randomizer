@@ -3,6 +3,8 @@ export type Boss = {
   name: string;
   game: string;
   image?: string;
+  /** The boss's page on the wiki its portrait comes from. */
+  wiki?: string;
 };
 
 export type Settings = {
@@ -36,7 +38,7 @@ export function slugify(text: string): string {
     .replace(/^-|-$/g, "");
 }
 
-type RawBoss = { name?: unknown; image?: unknown };
+type RawBoss = { name?: unknown; image?: unknown; wiki?: unknown };
 type RawGame = { name?: unknown; bosses?: unknown };
 
 /**
@@ -59,7 +61,12 @@ export function parseBosses(raw: unknown): Boss[] {
       if (seen.has(id)) continue;
       seen.add(id);
       const image = typeof entry.image === "string" && entry.image ? entry.image : undefined;
-      bosses.push({ id, name, game, image });
+      // Only https links reach an href, so the data can never inject a javascript: URL.
+      const wiki =
+        typeof entry.wiki === "string" && entry.wiki.startsWith("https://")
+          ? entry.wiki
+          : undefined;
+      bosses.push({ id, name, game, image, wiki });
     }
   }
   return bosses;

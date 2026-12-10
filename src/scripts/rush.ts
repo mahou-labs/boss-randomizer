@@ -89,6 +89,7 @@ function createSlot(index: number): HTMLLIElement {
       </div>
       <span class="card-name"></span>
       <span class="card-game"></span>
+      <a class="card-wiki" target="_blank" rel="noopener" hidden>Wiki ↗</a>
     </div>`;
   return li;
 }
@@ -110,6 +111,12 @@ function setCard(index: number, boss: Boss, state: CardState) {
   }
   const name = card.querySelector(".card-name") as HTMLElement;
   const game = card.querySelector(".card-game") as HTMLElement;
+  const wiki = card.querySelector(".card-wiki") as HTMLAnchorElement;
+  wiki.hidden = state === "rolling" || !boss.wiki;
+  if (boss.wiki) {
+    wiki.href = boss.wiki;
+    wiki.setAttribute("aria-label", `${boss.name} on the wiki`);
+  }
   if (state === "rolling") {
     name.textContent = "Rolling…";
     game.textContent = "";
@@ -256,7 +263,8 @@ function toggleBeaten(index: number) {
 ui.rush.addEventListener("click", (e) => {
   const target = e.target as HTMLElement;
   const slot = target.closest(".slot");
-  if (!slot) return;
+  // The wiki link opens in a new tab and leaves the card as it was.
+  if (!slot || target.closest(".card-wiki")) return;
   const index = [...ui.rush.children].indexOf(slot);
   if (target.closest(".reroll")) void rerollSlot(index);
   else toggleBeaten(index);

@@ -37,12 +37,26 @@ list.replaceChildren(
     meta.append(name, game);
     btn.append(thumb, meta);
     li.append(btn);
+    // A sibling of the button, since a link can't sit inside one.
+    if (boss.wiki) {
+      const wiki = document.createElement("a");
+      wiki.className = "pool-wiki";
+      wiki.href = boss.wiki;
+      wiki.target = "_blank";
+      wiki.rel = "noopener";
+      wiki.textContent = "↗";
+      wiki.title = wiki.ariaLabel = `${boss.name} on the wiki`;
+      li.append(wiki);
+    }
     return li;
   }),
 );
 
 list.addEventListener("click", (e) => {
-  const li = (e.target as HTMLElement).closest<HTMLLIElement>("li[data-id]");
+  const target = e.target as HTMLElement;
+  // The wiki link opens in a new tab and leaves the boss as it was.
+  if (target.closest(".pool-wiki")) return;
+  const li = target.closest<HTMLLIElement>("li[data-id]");
   if (!li) return;
   const id = li.dataset.id!;
   const excluded = new Set(settings.excludedBosses);

@@ -15,7 +15,10 @@ import {
 const bosses = parseBosses({
   games: [
     { name: "One", bosses: [{ name: "Alpha" }, { name: "Beta" }, { name: "Alpha" }, { name: "" }] },
-    { name: "Two", bosses: [{ name: "Gamma", image: "https://x/g.png" }] },
+    {
+      name: "Two",
+      bosses: [{ name: "Gamma", image: "https://x/g.png", wiki: "https://x/wiki/Gamma" }],
+    },
     { name: "Three", bosses: [{ name: "Delta" }, { image: "no-name.png" }] },
     { bosses: [{ name: "No game" }] },
   ],
@@ -36,6 +39,7 @@ describe("parseBosses", () => {
       name: "Gamma",
       game: "Two",
       image: "https://x/g.png",
+      wiki: "https://x/wiki/Gamma",
     });
   });
 
@@ -129,5 +133,23 @@ describe("sizedImage", () => {
     const scaled =
       "https://static.wikia.nocookie.net/hk/images/0/06/A.png/revision/latest/scale-to-width-down/200";
     expect(sizedImage(scaled, 96)).toBe(scaled);
+  });
+});
+
+describe("parseBosses wiki links", () => {
+  it("keeps https wiki links and drops anything else", () => {
+    const parsed = parseBosses({
+      games: [
+        {
+          name: "G",
+          bosses: [
+            { name: "A", wiki: "https://g.wiki.gg/wiki/A" },
+            { name: "B", wiki: "javascript:alert(1)" },
+            { name: "C", wiki: "http://g.example/C" },
+          ],
+        },
+      ],
+    });
+    expect(parsed.map((b) => b.wiki)).toEqual(["https://g.wiki.gg/wiki/A", undefined, undefined]);
   });
 });

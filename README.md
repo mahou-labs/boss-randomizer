@@ -21,7 +21,7 @@ Bosses come from `src/data/bosses.json`, grouped by game:
 }
 ```
 
-Other fields (`slug`, `wiki`, `image_type`, `generated`) are ignored. `image` is optional. A boss without one, or whose image fails to load, shows a colored monogram. Entries missing a name are dropped, and duplicates are kept once.
+`wiki` links each boss to its wiki page, from the Rush cards and the Bosses grid; only `https` links are kept. Other fields (`slug`, `image_type`, `generated`) are ignored. `image` and `wiki` are optional. A boss without an image, or whose image fails to load, shows a colored monogram. Entries missing a name are dropped, and duplicates are kept once.
 
 Images are hotlinked from the games' wikis. Fandom (`static.wikia.nocookie.net`) refuses requests without a `Referer` header, so the page must keep sending one; don't set `referrerpolicy="no-referrer"` on boss images.
 
