@@ -36,23 +36,31 @@ export function slugify(text: string): string {
     .replace(/^-|-$/g, "");
 }
 
-type RawBoss = { name?: unknown; game?: unknown; image?: unknown };
+type RawBoss = { name?: unknown; image?: unknown };
+type RawGame = { name?: unknown; bosses?: unknown };
 
-/** Parses the raw JSON list once at build time. Drops entries without a name or game and dedupes ids. */
+/**
+ * Parses `{ games: [{ name, bosses: [{ name, image }] }] }` into a flat list.
+ * Drops entries without a name and keeps duplicate bosses once.
+ */
 export function parseBosses(raw: unknown): Boss[] {
-  if (!Array.isArray(raw)) throw new Error("bosses.json must be an array");
+  const games = (raw as { games?: unknown } | null)?.games;
+  if (!Array.isArray(games)) throw new Error("bosses.json must have a games array");
   const seen = new Set<string>();
   const bosses: Boss[] = [];
-  for (const entry of raw as RawBoss[]) {
-    if (typeof entry?.name !== "string" || typeof entry?.game !== "string") continue;
-    const name = entry.name.trim();
-    const game = entry.game.trim();
-    if (!name || !game) continue;
-    const id = slugify(`${game}-${name}`);
-    if (seen.has(id)) continue;
-    seen.add(id);
-    const image = typeof entry.image === "string" && entry.image ? entry.image : undefined;
-    bosses.push({ id, name, game, image });
+  for (const g of games as RawGame[]) {
+    if (typeof g?.name !== "string" || !Array.isArray(g.bosses)) continue;
+    const game = g.name.trim();
+    for (const entry of g.bosses as RawBoss[]) {
+      if (typeof entry?.name !== "string") continue;
+      const name = entry.name.trim();
+      if (!name || !game) continue;
+      const id = slugify(`${game}-${name}`);
+      if (seen.has(id)) continue;
+      seen.add(id);
+      const image = typeof entry.image === "string" && entry.image ? entry.image : undefined;
+      bosses.push({ id, name, game, image });
+    }
   }
   return bosses;
 }

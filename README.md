@@ -6,13 +6,22 @@ The site is fully static. Settings and progress stay in the browser's local stor
 
 ## Boss data
 
-Bosses come from `src/data/bosses.json`, an array of entries like this:
+Bosses come from `src/data/bosses.json`, grouped by game:
 
 ```json
-{ "name": "Boss name", "game": "Game title", "image": "https://example.com/boss.png" }
+{
+  "games": [
+    {
+      "name": "Game title",
+      "bosses": [{ "name": "Boss name", "image": "https://example.com/boss.png" }]
+    }
+  ]
+}
 ```
 
-`image` is optional. A boss without one, or whose image fails to load, shows a colored monogram. Entries missing a name or game are dropped, and duplicates are kept once.
+Other fields (`slug`, `wiki`, `image_type`, `generated`) are ignored. `image` is optional. A boss without one, or whose image fails to load, shows a colored monogram. Entries missing a name are dropped, and duplicates are kept once.
+
+Images are hotlinked from the games' wikis. Fandom (`static.wikia.nocookie.net`) refuses requests without a `Referer` header, so the page must keep sending one; don't set `referrerpolicy="no-referrer"` on boss images.
 
 ## Commands
 

@@ -11,15 +11,14 @@ import {
   DEFAULT_SETTINGS,
 } from "./bosses";
 
-const bosses = parseBosses([
-  { name: "Alpha", game: "One" },
-  { name: "Beta", game: "One" },
-  { name: "Gamma", game: "Two" },
-  { name: "Delta", game: "Three" },
-  { name: "Alpha", game: "One" },
-  { name: "", game: "Nope" },
-  { game: "Missing name" },
-]);
+const bosses = parseBosses({
+  games: [
+    { name: "One", bosses: [{ name: "Alpha" }, { name: "Beta" }, { name: "Alpha" }, { name: "" }] },
+    { name: "Two", bosses: [{ name: "Gamma", image: "https://x/g.png" }] },
+    { name: "Three", bosses: [{ name: "Delta" }, { image: "no-name.png" }] },
+    { bosses: [{ name: "No game" }] },
+  ],
+});
 
 function seeded(seed: number) {
   return () => {
@@ -31,6 +30,16 @@ function seeded(seed: number) {
 describe("parseBosses", () => {
   it("keeps valid entries once each", () => {
     expect(bosses.map((b) => b.id)).toEqual(["one-alpha", "one-beta", "two-gamma", "three-delta"]);
+    expect(bosses[2]).toEqual({
+      id: "two-gamma",
+      name: "Gamma",
+      game: "Two",
+      image: "https://x/g.png",
+    });
+  });
+
+  it("rejects a file without a games array", () => {
+    expect(() => parseBosses([])).toThrow();
   });
 });
 

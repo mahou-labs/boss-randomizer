@@ -114,7 +114,6 @@ function preload(url: string): Promise<void> {
   if (loadedImages.has(url)) return Promise.resolve();
   return new Promise((resolve) => {
     const img = new Image();
-    img.referrerPolicy = "no-referrer";
     img.onload = () => {
       loadedImages.add(url);
       resolve();
@@ -142,7 +141,6 @@ function paintArt(frame: HTMLElement, boss: Boss, lazy = false) {
   img.className = "art";
   img.alt = "";
   img.decoding = "async";
-  img.referrerPolicy = "no-referrer";
   if (lazy) img.loading = "lazy";
   img.onerror = () => img.replaceWith(fallback());
   img.onload = () => loadedImages.add(img.src);
