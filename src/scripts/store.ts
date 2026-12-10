@@ -6,6 +6,7 @@ import {
   parseBosses,
   parseSettings,
   poolFor,
+  sizedImage,
 } from "../lib/bosses";
 
 export const BOSSES = parseBosses(raw);
@@ -81,11 +82,19 @@ export function preload(url: string): Promise<void> {
   });
 }
 
+/** Request widths, about twice each tile's CSS size so portraits stay sharp on dense screens. */
+const ART_WIDTH = { card: 480, thumb: 320, face: 96 } as const;
+export type ArtSize = keyof typeof ART_WIDTH;
+
+export function artUrl(image: string, size: ArtSize): string {
+  return sizedImage(image, ART_WIDTH[size]);
+}
+
 /**
  * Renders a boss portrait into `frame`, falling back to a colored monogram.
  * Boss images keep the default referrer policy: Fandom's CDN answers 403 without a Referer.
  */
-export function paintArt(frame: HTMLElement, boss: Boss, lazy = false) {
+export function paintArt(frame: HTMLElement, boss: Boss, size: ArtSize, lazy = false) {
   frame.querySelector(".art, .fallback")?.remove();
   const fallback = () => {
     const div = document.createElement("div");
@@ -103,9 +112,17 @@ export function paintArt(frame: HTMLElement, boss: Boss, lazy = false) {
   img.alt = "";
   img.decoding = "async";
   if (lazy) img.loading = "lazy";
-  img.onerror = () => img.replaceWith(fallback());
-  img.onload = () => loadedImages.add(img.src);
-  img.src = boss.image;
+  const original = boss.image;
+  const src = artUrl(original, size);
+  // Fandom can answer 503 while it makes a size for the first time: try the original first.
+  let triedOriginal = src === original;
+  img.onerror = () => {
+    if (triedOriginal) return img.replaceWith(fallback());
+    triedOriginal = true;
+    img.src = original;
+  };
+  img.onload = () => loadedImages.add(src);
+  img.src = src;
   frame.prepend(img);
 }
 

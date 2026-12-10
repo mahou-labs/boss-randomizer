@@ -8,6 +8,7 @@ import {
   pickRush,
   poolFor,
   rerollOne,
+  sizedImage,
   DEFAULT_SETTINGS,
 } from "./bosses";
 
@@ -109,5 +110,24 @@ describe("stored state", () => {
   it("rejects runs that name unknown bosses", () => {
     expect(parseRun({ bossIds: ["one-alpha", "ghost"] }, bosses)).toBeUndefined();
     expect(decodeRunHash("#rush=", bosses)).toBeUndefined();
+  });
+});
+
+describe("sizedImage", () => {
+  it("asks Fandom for a scaled copy and keeps the cache buster", () => {
+    const url = "https://static.wikia.nocookie.net/hk/images/0/06/A.png/revision/latest?cb=2018";
+    expect(sizedImage(url, 96)).toBe(
+      "https://static.wikia.nocookie.net/hk/images/0/06/A.png/revision/latest/scale-to-width-down/96?cb=2018",
+    );
+    expect(sizedImage(url.replace("?cb=2018", ""), 96)).toMatch(/\/scale-to-width-down\/96$/);
+  });
+
+  it("leaves other hosts and already scaled Fandom images alone", () => {
+    expect(sizedImage("https://terraria.wiki.gg/images/Betsy.png?f89f2c", 96)).toBe(
+      "https://terraria.wiki.gg/images/Betsy.png?f89f2c",
+    );
+    const scaled =
+      "https://static.wikia.nocookie.net/hk/images/0/06/A.png/revision/latest/scale-to-width-down/200";
+    expect(sizedImage(scaled, 96)).toBe(scaled);
   });
 });

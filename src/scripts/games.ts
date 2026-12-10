@@ -22,7 +22,7 @@ list.replaceChildren(
     for (const boss of bosses.filter((b) => b.image).slice(0, 3)) {
       const face = document.createElement("div");
       face.className = "game-face";
-      paintArt(face, boss, true);
+      paintArt(face, boss, "face", true);
       faces.append(face);
     }
 

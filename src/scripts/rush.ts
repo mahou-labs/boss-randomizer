@@ -15,6 +15,7 @@ import {
   BOSSES,
   BY_ID,
   GAMES,
+  artUrl,
   currentPool,
   loadedImages,
   onSettings,
@@ -105,7 +106,7 @@ function setCard(index: number, boss: Boss, state: CardState) {
   card.dataset.state = state;
   if (card.dataset.boss !== boss.id) {
     card.dataset.boss = boss.id;
-    paintArt(frameAt(index), boss);
+    paintArt(frameAt(index), boss, "card");
   }
   const name = card.querySelector(".card-name") as HTMLElement;
   const game = card.querySelector(".card-game") as HTMLElement;
@@ -139,9 +140,9 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** Flicks through random portraits, slowing down, then lands on `final`. */
 async function rollCard(index: number, final: Boss, pool: Boss[], duration: number) {
-  const ready = final.image ? preload(final.image) : Promise.resolve();
+  const ready = final.image ? preload(artUrl(final.image, "card")) : Promise.resolve();
   if (!reducedMotion.matches) {
-    const flicker = pool.filter((b) => !b.image || loadedImages.has(b.image));
+    const flicker = pool.filter((b) => !b.image || loadedImages.has(artUrl(b.image, "card")));
     const choices = flicker.length >= 4 ? flicker : pool;
     const start = performance.now();
     let last: Boss | undefined;
@@ -351,8 +352,8 @@ if (run) saveRun();
 // Warm a handful of portraits so the first spin flickers through real art.
 const warm = () => {
   const urls = currentPool()
-    .map((b) => b.image)
-    .filter((u): u is string => Boolean(u));
+    .filter((b) => b.image)
+    .map((b) => artUrl(b.image!, "card"));
   for (let i = 0; i < Math.min(30, urls.length); i++) {
     void preload(urls[Math.floor(Math.random() * urls.length)]);
   }

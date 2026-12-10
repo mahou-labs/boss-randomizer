@@ -27,7 +27,7 @@ list.replaceChildren(
     btn.className = "pool-item";
     const thumb = document.createElement("div");
     thumb.className = "pool-thumb";
-    paintArt(thumb, boss, true);
+    paintArt(thumb, boss, "thumb", true);
     const meta = document.createElement("div");
     meta.className = "pool-meta";
     const name = document.createElement("strong");

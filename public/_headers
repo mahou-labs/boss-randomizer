@@ -1,4 +1,19 @@
 # Response headers for Cloudflare's static asset serving.
+
+# Security headers for every response.
+# The CSP allows only this site's own scripts and styles; the build has no inline
+# ones, and scripts set styles through the CSSOM, which CSP doesn't block. Boss
+# portraits are hotlinked from Fandom and wiki.gg, so img-src lists those hosts.
+# Referrer-Policy stays the browser default: Fandom's CDN refuses images without
+# a Referer, so never tighten it to no-referrer.
+/*
+  Content-Security-Policy: default-src 'self'; img-src 'self' https://static.wikia.nocookie.net https://*.wiki.gg; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+
 # Hashed build assets never change, so browsers can keep them for a year.
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable

@@ -162,3 +162,16 @@ export function decodeRunHash(hash: string, bosses: Boss[]): Run | undefined {
   if (!match) return undefined;
   return parseRun({ bossIds: match[1].split(",").map(decodeURIComponent) }, bosses);
 }
+
+const FANDOM_IMAGE = /^(https:\/\/static\.wikia\.nocookie\.net\/.+\/revision\/latest)(\?.*)?$/;
+
+/**
+ * Asks the image host for a copy about `width` pixels wide. Fandom otherwise
+ * sends the full-size original, often 1–2 MB for a tile drawn at 44 px.
+ * Fandom never scales up, so a width above the original's returns the original.
+ */
+export function sizedImage(url: string, width: number): string {
+  const match = FANDOM_IMAGE.exec(url);
+  if (!match) return url;
+  return `${match[1]}/scale-to-width-down/${width}${match[2] ?? ""}`;
+}
