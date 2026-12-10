@@ -83,9 +83,30 @@
 }
 
 main {
+  flex: 1;
+  width: 100%;
+  box-sizing: border-box;
   max-width: 1400px;
   margin: 0 auto;
-  padding: 16px 16px 64px;
+  padding: 16px 16px 32px;
+}
+
+.site-footer {
+  padding: 16px 16px 24px;
+  text-align: center;
+  color: var(--ink-3);
+  font-size: 13px;
+}
+.site-footer a {
+  color: var(--ink-2);
+  text-underline-offset: 3px;
+}
+.site-footer a:hover {
+  color: var(--ink);
+}
+.site-footer .heart {
+  color: var(--accent);
+  font-weight: 700;
 }
 
 /* Stage */
