@@ -8,6 +8,10 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+## Git
+
+Never add Claude (or any AI tool) as a co-author. Commit messages must not contain `Co-Authored-By: Claude ...` trailers or "Generated with Claude Code" lines.
+
 ## Documentation
 
 Full documentation: https://docs.astro.build
