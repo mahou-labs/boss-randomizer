@@ -1,0 +1,10 @@
+[
+  { "name": "Sample Boss A", "game": "Sample Game One" },
+  { "name": "Sample Boss B", "game": "Sample Game One" },
+  { "name": "Sample Boss C", "game": "Sample Game Two" },
+  { "name": "Sample Boss D", "game": "Sample Game Two" },
+  { "name": "Sample Boss E", "game": "Sample Game Three" },
+  { "name": "Sample Boss F", "game": "Sample Game Three" },
+  { "name": "Sample Boss G", "game": "Sample Game Four" },
+  { "name": "Sample Boss H", "game": "Sample Game Four" }
+]
