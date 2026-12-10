@@ -113,6 +113,7 @@ function setCard(index: number, boss: Boss, state: CardState) {
     name.textContent = "Rolling…";
     game.textContent = "";
     card.removeAttribute("aria-label");
+    card.removeAttribute("title");
   } else {
     name.textContent = boss.name;
     card.title = `${boss.name} · ${boss.game}`;
