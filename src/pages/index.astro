@@ -8,6 +8,7 @@ import { DEFAULT_SETTINGS } from "../lib/bosses";
   description="Roll a random boss rush from your favorite games. Pick the games, the number of bosses, and track your progress."
   tab="rush"
 >
+  <div class="rush-page">
     <section class="stage" aria-label="Your boss rush">
       <div class="progress" id="progress" hidden>
         <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
@@ -42,6 +43,7 @@ import { DEFAULT_SETTINGS } from "../lib/bosses";
         <button type="button" class="ghost" id="reset" disabled>Reset progress</button>
       </div>
     </section>
+  </div>
 
   <script>
     import "../scripts/rush";

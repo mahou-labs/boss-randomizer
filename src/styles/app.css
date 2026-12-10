@@ -144,23 +144,41 @@ main {
   color: var(--ink-3);
   margin: 0;
 }
+.rush-page {
+  display: flex;
+  flex-direction: column;
+}
+/* One row that scrolls sideways once the rush outgrows the screen. */
 .rush {
   list-style: none;
   margin: 0;
-  padding: 8px 4px;
+  padding: 16px 32px 20px;
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
   align-items: flex-start;
-  gap: 12px 0;
   width: 100%;
+  box-sizing: border-box;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: 32px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+  mask-image: linear-gradient(90deg, transparent, #000 32px, #000 calc(100% - 32px), transparent);
+}
+.rush > .slot:first-child {
+  margin-left: auto;
+}
+.rush > .slot:last-child {
+  margin-right: auto;
 }
 .rush:empty {
   display: none;
 }
 .slot {
   display: flex;
+  flex: none;
   align-items: flex-start;
+  scroll-snap-align: start;
   animation: slot-in 0.45s var(--ease-out) both;
   animation-delay: calc(var(--i) * 50ms);
 }
@@ -793,9 +811,32 @@ main {
   .slot + .slot::before {
     content: none;
   }
+  .rush-page .controls {
+    order: -1;
+    gap: 12px 16px;
+    padding: 8px 0 0;
+  }
+  .controls .spin {
+    order: 1;
+  }
+  .controls .secondary {
+    order: 2;
+  }
+  .stage {
+    min-height: 0;
+  }
   .rush {
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 16px;
+    padding: 8px 0;
+    overflow: visible;
+    mask-image: none;
     --card-w: calc(50vw - 32px);
+  }
+  .rush > .slot:first-child,
+  .rush > .slot:last-child {
+    margin: 0;
   }
   .card {
     --card-w: calc(50vw - 32px);

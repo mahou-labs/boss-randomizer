@@ -167,6 +167,17 @@ async function rollCard(index: number, final: Boss, pool: Boss[], duration: numb
   );
 }
 
+/** Keeps the card that just landed in view when the rush scrolls sideways. */
+function follow(index: number) {
+  const slot = ui.rush.children[index] as HTMLElement | undefined;
+  if (!slot || ui.rush.scrollWidth <= ui.rush.clientWidth) return;
+  const overflow = slot.getBoundingClientRect().right - ui.rush.getBoundingClientRect().right;
+  const left = ui.rush.scrollLeft + overflow + 32;
+  if (left > ui.rush.scrollLeft) {
+    ui.rush.scrollTo({ left, behavior: reducedMotion.matches ? "auto" : "smooth" });
+  }
+}
+
 async function spin() {
   if (phase === "rolling") return;
   const pool = currentPool();
@@ -181,7 +192,10 @@ async function spin() {
   render();
   ui.rush.replaceChildren(...picked.map((_, i) => createSlot(i)));
   picked.forEach((b, i) => setCard(i, b, "rolling"));
-  await Promise.all(picked.map((b, i) => rollCard(i, b, pool, 900 + i * 380)));
+  ui.rush.scrollTo({ left: 0 });
+  await Promise.all(
+    picked.map((b, i) => rollCard(i, b, pool, 900 + i * 380).then(() => follow(i))),
+  );
   phase = "ready";
   saveRun();
   render();
