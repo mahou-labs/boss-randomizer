@@ -4496,6 +4496,2982 @@
           "image_type": "webp"
         }
       ]
+    },
+    {
+      "slug": "demons-souls",
+      "name": "Demon's Souls",
+      "source": "https://demonssouls.fandom.com",
+      "bosses": [
+        {
+          "name": "Adjudicator",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/8/86/Demons_Souls_007.jpg/revision/latest?cb=20130417182117",
+          "wiki": "https://demonssouls.fandom.com/wiki/Adjudicator",
+          "image_type": "webp"
+        },
+        {
+          "name": "Armor Spider",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/0/0e/Armor_Spider.png/revision/latest?cb=20130625071536",
+          "wiki": "https://demonssouls.fandom.com/wiki/Armor_Spider",
+          "image_type": "webp"
+        },
+        {
+          "name": "Dirty Colossus",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/2/2c/Dirty_Colossus.png/revision/latest?cb=20130712075045",
+          "wiki": "https://demonssouls.fandom.com/wiki/Dirty_Colossus",
+          "image_type": "webp"
+        },
+        {
+          "name": "Dragon God",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/5/50/Dragon_God_Bust.png/revision/latest?cb=20140901003609",
+          "wiki": "https://demonssouls.fandom.com/wiki/Dragon_God",
+          "image_type": "webp"
+        },
+        {
+          "name": "Flamelurker",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/3/32/Flamelurker_01.png/revision/latest?cb=20130716081225",
+          "wiki": "https://demonssouls.fandom.com/wiki/Flamelurker",
+          "image_type": "webp"
+        },
+        {
+          "name": "Fool's Idol",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/1/10/Fools_idol_render.png/revision/latest?cb=20130624144722",
+          "wiki": "https://demonssouls.fandom.com/wiki/Fool%27s_Idol",
+          "image_type": "webp"
+        },
+        {
+          "name": "King Allant XII",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/4/47/True_King_Allant_%28906x513%29.png/revision/latest?cb=20250621130018",
+          "wiki": "https://demonssouls.fandom.com/wiki/King_Allant_XII",
+          "image_type": "webp"
+        },
+        {
+          "name": "Leechmonger",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/b/b0/Leechmonger_01.png/revision/latest?cb=20130715103125",
+          "wiki": "https://demonssouls.fandom.com/wiki/Leechmonger",
+          "image_type": "webp"
+        },
+        {
+          "name": "Maiden Astraea",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/e/e8/Maiden_Astraea_render.png/revision/latest?cb=20130629050116",
+          "wiki": "https://demonssouls.fandom.com/wiki/Maiden_Astraea",
+          "image_type": "webp"
+        },
+        {
+          "name": "Maiden in Black",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/d/d6/Maiden_in_Black_Loading.jpg/revision/latest?cb=20130429061232",
+          "wiki": "https://demonssouls.fandom.com/wiki/Maiden_in_Black",
+          "image_type": "webp"
+        },
+        {
+          "name": "Maneater",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/5/51/Maneater_%28600x530%29.png/revision/latest?cb=20250621113350",
+          "wiki": "https://demonssouls.fandom.com/wiki/Maneater",
+          "image_type": "webp"
+        },
+        {
+          "name": "Old Hero",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/f/f2/Old_Hero_Render.png/revision/latest?cb=20140901005441",
+          "wiki": "https://demonssouls.fandom.com/wiki/Old_Hero",
+          "image_type": "webp"
+        },
+        {
+          "name": "Old King Allant",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/1/1c/Allant.png/revision/latest?cb=20130625202303",
+          "wiki": "https://demonssouls.fandom.com/wiki/Old_King_Allant",
+          "image_type": "webp"
+        },
+        {
+          "name": "Old King Doran",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/f/f7/Old_King_Doran_image1.jpg/revision/latest?cb=20100627113109",
+          "wiki": "https://demonssouls.fandom.com/wiki/Old_King_Doran",
+          "image_type": "webp"
+        },
+        {
+          "name": "Old Monk",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/f/f2/OldMonk1.png/revision/latest?cb=20231119164013",
+          "wiki": "https://demonssouls.fandom.com/wiki/Old_Monk",
+          "image_type": "webp"
+        },
+        {
+          "name": "Penetrator",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/5/56/PenetratorRender.png/revision/latest?cb=20130702154933",
+          "wiki": "https://demonssouls.fandom.com/wiki/Penetrator",
+          "image_type": "webp"
+        },
+        {
+          "name": "Phalanx",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/3/32/Phalanx.png/revision/latest?cb=20130623223303",
+          "wiki": "https://demonssouls.fandom.com/wiki/Phalanx",
+          "image_type": "webp"
+        },
+        {
+          "name": "Storm King",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/c/cc/Storm_King.png/revision/latest?cb=20130624234347",
+          "wiki": "https://demonssouls.fandom.com/wiki/Storm_King",
+          "image_type": "webp"
+        },
+        {
+          "name": "Tower Knight",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/a/aa/Tower_Kinght.png/revision/latest?cb=20130624150654",
+          "wiki": "https://demonssouls.fandom.com/wiki/Tower_Knight",
+          "image_type": "webp"
+        },
+        {
+          "name": "Vanguard",
+          "image": "https://static.wikia.nocookie.net/demonssouls/images/f/fd/Vanguard.png/revision/latest?cb=20130703084848",
+          "wiki": "https://demonssouls.fandom.com/wiki/Vanguard",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "lies-of-p",
+      "name": "Lies of P",
+      "source": "https://liesofp.fandom.com",
+      "bosses": [
+        {
+          "name": "Black Cat",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/c/cf/Black_Cat.png/revision/latest?cb=20230923071725",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Black_Cat",
+          "image_type": "webp"
+        },
+        {
+          "name": "Black Rabbit Brotherhood",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/4/44/Black_Rabbit_Brotherhood.jpeg/revision/latest?cb=20230922120429",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Black_Rabbit_Brotherhood",
+          "image_type": "webp"
+        },
+        {
+          "name": "Champion Victor",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/1/15/Champion_Victor_1.jpeg/revision/latest?cb=20230919024729",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Champion_Victor",
+          "image_type": "webp"
+        },
+        {
+          "name": "Corrupted Parade Master",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/f/f8/Corrupted_Parade_Master.jpeg/revision/latest?cb=20230930094356",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Corrupted_Parade_Master",
+          "image_type": "webp"
+        },
+        {
+          "name": "Door Guardian",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/7/74/Door_Guardian.jpeg/revision/latest?cb=20230922145435",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Door_Guardian",
+          "image_type": "webp"
+        },
+        {
+          "name": "Eldest of The Black Rabbit Brotherhood",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/f/f8/Eldest_of_the_Black_Rabbit_Brotherhood.jpeg/revision/latest?cb=20230919034719",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Eldest_of_The_Black_Rabbit_Brotherhood",
+          "image_type": "webp"
+        },
+        {
+          "name": "Fallen Archbishop Andreus",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/8/8e/Fallen_Archbishop_Andreus.jpeg/revision/latest?cb=20230917053731",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Fallen_Archbishop_Andreus",
+          "image_type": "webp"
+        },
+        {
+          "name": "Green Monster Of The Swamp",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/c/c9/Green_Monster_of_the_Swamp_1.jpeg/revision/latest?cb=20231008034346",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Green_Monster_Of_The_Swamp",
+          "image_type": "webp"
+        },
+        {
+          "name": "King's Flame, Fuoco",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/6/6e/King%27s_Flame_Fuoco.jpeg/revision/latest?cb=20230917053216",
+          "wiki": "https://lies-of-p.fandom.com/wiki/King%27s_Flame,_Fuoco",
+          "image_type": "webp"
+        },
+        {
+          "name": "Laxasia The Complete",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/3/3d/Laxasia_The_Complete_P1.jpeg/revision/latest?cb=20230923065401",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Laxasia_The_Complete",
+          "image_type": "webp"
+        },
+        {
+          "name": "Mad Clown Puppet",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/a/ab/Mad_Clown_Puppet.jpeg/revision/latest?cb=20230925132517",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Mad_Clown_Puppet",
+          "image_type": "webp"
+        },
+        {
+          "name": "Mad Donkey",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/2/29/Mad_Donkey.jpeg/revision/latest?cb=20230925105729",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Mad_Donkey",
+          "image_type": "webp"
+        },
+        {
+          "name": "Markiona, Puppeteer of Death",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/d/da/Markiona_Close_Up.jpg/revision/latest?cb=20250703021039",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Markiona,_Puppeteer_of_Death",
+          "image_type": "webp"
+        },
+        {
+          "name": "Nameless Puppet",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/3/31/Nameless_Puppet_Phase_1.jpeg/revision/latest?cb=20230924004340",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Nameless_Puppet",
+          "image_type": "webp"
+        },
+        {
+          "name": "Owl Doctor",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/e/e5/Owl_Doctor.jpeg/revision/latest?cb=20230919143307",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Owl_Doctor",
+          "image_type": "webp"
+        },
+        {
+          "name": "Parade Master",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/b/bc/Parade_Master_1.png/revision/latest?cb=20230914151309",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Parade_Master",
+          "image_type": "webp"
+        },
+        {
+          "name": "Puppet Of The Future",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/9/99/Puppet_of_the_Future.jpeg/revision/latest?cb=20230925131200",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Puppet_Of_The_Future",
+          "image_type": "webp"
+        },
+        {
+          "name": "Red Fox",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/2/21/Red_Fox.png/revision/latest?cb=20230923071715",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Red_Fox",
+          "image_type": "webp"
+        },
+        {
+          "name": "Robber Weasel",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/a/a3/Robber_Weasel.jpeg/revision/latest?cb=20230930093527",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Robber_Weasel",
+          "image_type": "webp"
+        },
+        {
+          "name": "Romeo, King of Puppets",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/5/54/King_of_Puppets_1.jpeg/revision/latest?cb=20230919010337",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Romeo,_King_of_Puppets",
+          "image_type": "webp"
+        },
+        {
+          "name": "Scrapped Watchman",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/0/0d/Scrapped_Watchman.png/revision/latest?cb=20230917052326",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Scrapped_Watchman",
+          "image_type": "webp"
+        },
+        {
+          "name": "Simon Manus, Awakened God",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/9/91/Simon_Manus%2C_Arm_of_God.jpeg/revision/latest?cb=20230923152106",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Simon_Manus,_Awakened_God",
+          "image_type": "webp"
+        },
+        {
+          "name": "Survivor",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/c/cf/Survivor.jpeg/revision/latest?cb=20230925153415",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Survivor",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Atoned",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/f/fb/The_Atoned.jpeg/revision/latest?cb=20230930004107",
+          "wiki": "https://lies-of-p.fandom.com/wiki/The_Atoned",
+          "image_type": "webp"
+        },
+        {
+          "name": "Walker Of Illusions",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/6/6c/Walker_of_Illusions.jpeg/revision/latest?cb=20230930071024",
+          "wiki": "https://lies-of-p.fandom.com/wiki/Walker_Of_Illusions",
+          "image_type": "webp"
+        },
+        {
+          "name": "White Lady",
+          "image": "https://static.wikia.nocookie.net/lies-of-p/images/1/12/White_Lady.jpeg/revision/latest?cb=20230924153722",
+          "wiki": "https://lies-of-p.fandom.com/wiki/White_Lady",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "blasphemous",
+      "name": "Blasphemous",
+      "source": "https://blasphemous.fandom.com",
+      "bosses": [
+        {
+          "name": "Amanecida of the Bejeweled Arrow",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/7/79/Amanecida_of_the_Bejeweled_Arrow.png/revision/latest?cb=20210810004937",
+          "wiki": "https://blasphemous.fandom.com/wiki/Amanecida_of_the_Bejeweled_Arrow",
+          "image_type": "webp"
+        },
+        {
+          "name": "Amanecida of the Chiselled Steel",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/8/8f/Amanecida_of_the_Chiselled_Steel.png/revision/latest?cb=20210810004810",
+          "wiki": "https://blasphemous.fandom.com/wiki/Amanecida_of_the_Chiselled_Steel",
+          "image_type": "webp"
+        },
+        {
+          "name": "Amanecida of the Golden Blades",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/d/df/Amanecida_of_the_Golden_Blades.png/revision/latest?cb=20210810005021",
+          "wiki": "https://blasphemous.fandom.com/wiki/Amanecida_of_the_Golden_Blades",
+          "image_type": "webp"
+        },
+        {
+          "name": "Amanecida of the Molten Thorn",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/f/f7/Amanecida_of_the_Molten_Thorn.png/revision/latest?cb=20210810004706",
+          "wiki": "https://blasphemous.fandom.com/wiki/Amanecida_of_the_Molten_Thorn",
+          "image_type": "webp"
+        },
+        {
+          "name": "Crisanta of the Wrapped Agony",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/f/f7/Crisanta_of_the_Wrapped_Agony.png/revision/latest?cb=20190918202953",
+          "wiki": "https://blasphemous.fandom.com/wiki/Crisanta_of_the_Wrapped_Agony",
+          "image_type": "webp"
+        },
+        {
+          "name": "Escribar",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/5/54/Escribar.png/revision/latest?cb=20190917211017",
+          "wiki": "https://blasphemous.fandom.com/wiki/Escribar",
+          "image_type": "webp"
+        },
+        {
+          "name": "Escribar, Sentinel of the Eternal Procession",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/8/8f/Escribar%2C_Sentinel_of_the_Eternal_Procession.png/revision/latest?cb=20230821224751",
+          "wiki": "https://blasphemous.fandom.com/wiki/Escribar,_Sentinel_of_the_Eternal_Procession",
+          "image_type": "webp"
+        },
+        {
+          "name": "Esdras",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/a/a6/Esdras.png/revision/latest?cb=20190915203237",
+          "wiki": "https://blasphemous.fandom.com/wiki/Esdras",
+          "image_type": "webp"
+        },
+        {
+          "name": "Eviterno, First of the Penitents",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/9/96/Eviterno%2C_First_of_the_Penitents.png/revision/latest?cb=20230831171605",
+          "wiki": "https://blasphemous.fandom.com/wiki/Eviterno,_First_of_the_Penitents",
+          "image_type": "webp"
+        },
+        {
+          "name": "Exposito",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/d/d3/Exposito.png/revision/latest?cb=20190915212429",
+          "wiki": "https://blasphemous.fandom.com/wiki/Exposito",
+          "image_type": "webp"
+        },
+        {
+          "name": "Isidora, Voice of the Dead",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/5/57/Isidora%2C_Voice_of_the_Dead.png/revision/latest?cb=20230821134512",
+          "wiki": "https://blasphemous.fandom.com/wiki/Isidora,_Voice_of_the_Dead",
+          "image_type": "webp"
+        },
+        {
+          "name": "Last Son of the Miracle",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/7/74/Last_Son_of_the_Miracle.png/revision/latest?cb=20190922142528",
+          "wiki": "https://blasphemous.fandom.com/wiki/Last_Son_of_the_Miracle",
+          "image_type": "webp"
+        },
+        {
+          "name": "Laudes, the First of the Amanecidas",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/4/4a/Laudes%2C_the_First_of_the_Amanecidas.png/revision/latest?cb=20210810004156",
+          "wiki": "https://blasphemous.fandom.com/wiki/Laudes,_the_First_of_the_Amanecidas",
+          "image_type": "webp"
+        },
+        {
+          "name": "Melquiades",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/2/29/Melquiades.png/revision/latest?cb=20190918201644",
+          "wiki": "https://blasphemous.fandom.com/wiki/Melquiades",
+          "image_type": "webp"
+        },
+        {
+          "name": "Our Lady of the Charred Visage",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/d/dc/Our_Lady_of_the_Charred_Visage.png/revision/latest?cb=20190915195934",
+          "wiki": "https://blasphemous.fandom.com/wiki/Our_Lady_of_the_Charred_Visage",
+          "image_type": "webp"
+        },
+        {
+          "name": "Perpetva",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/c/c6/Perpetva.png/revision/latest?cb=20190908131556",
+          "wiki": "https://blasphemous.fandom.com/wiki/Perpetva",
+          "image_type": "webp"
+        },
+        {
+          "name": "Quirce",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/c/c8/Quirce.png/revision/latest?cb=20190916195759",
+          "wiki": "https://blasphemous.fandom.com/wiki/Quirce",
+          "image_type": "webp"
+        },
+        {
+          "name": "Sierpes",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/7/73/Sierpes.png/revision/latest?cb=20230821143043",
+          "wiki": "https://blasphemous.fandom.com/wiki/Sierpes",
+          "image_type": "webp"
+        },
+        {
+          "name": "Ten Piedad",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/8/84/Ten_Piedad.png/revision/latest?cb=20190908131523",
+          "wiki": "https://blasphemous.fandom.com/wiki/Ten_Piedad",
+          "image_type": "webp"
+        },
+        {
+          "name": "Tres Angustias",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/5/5b/Tres_Angustias_solo.png/revision/latest?cb=20190914143807",
+          "wiki": "https://blasphemous.fandom.com/wiki/Tres_Angustias",
+          "image_type": "webp"
+        },
+        {
+          "name": "Warden of the Silent Sorrow",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/e/eb/Warden_of_the_Silent_Sorrow.png/revision/latest?cb=20190917211851",
+          "wiki": "https://blasphemous.fandom.com/wiki/Warden_of_the_Silent_Sorrow",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "blasphemous-2",
+      "name": "Blasphemous 2",
+      "source": "https://blasphemous.fandom.com",
+      "bosses": [
+        {
+          "name": "Afilaor, Sentinel of the Emery",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/f/f7/Afilaor%2C_Sentinel_of_the_Emery.png/revision/latest?cb=20230831110954",
+          "wiki": "https://blasphemous.fandom.com/wiki/Afilaor,_Sentinel_of_the_Emery",
+          "image_type": "webp"
+        },
+        {
+          "name": "Benedicta of the Endless Orison",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/1/1a/Benedicta_of_the_Endless_Orison.png/revision/latest?cb=20230831121210",
+          "wiki": "https://blasphemous.fandom.com/wiki/Benedicta_of_the_Endless_Orison",
+          "image_type": "webp"
+        },
+        {
+          "name": "Brother Asterion",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/2/28/Brother_Asterion_SpriteWork_Sin_nombre.png/revision/latest?cb=20250921161418",
+          "wiki": "https://blasphemous.fandom.com/wiki/Brother_Asterion",
+          "image_type": "webp"
+        },
+        {
+          "name": "Eviterno, Last Desecrator",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/9/9f/Eviterno%2C_Last_Desecrator.png/revision/latest?cb=20230831173444",
+          "wiki": "https://blasphemous.fandom.com/wiki/Eviterno,_Last_Desecrator",
+          "image_type": "webp"
+        },
+        {
+          "name": "Faceless One, Chisel of Oblivion",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/9/90/Faceless_One%2C_Chisel_of_Oblivion.png/revision/latest?cb=20230829155152",
+          "wiki": "https://blasphemous.fandom.com/wiki/Faceless_One,_Chisel_of_Oblivion",
+          "image_type": "webp"
+        },
+        {
+          "name": "Great Preceptor Radamés",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/e/ea/Great_Preceptor_Radam%C3%A9s.png/revision/latest?cb=20230831100707",
+          "wiki": "https://blasphemous.fandom.com/wiki/Great_Preceptor_Radam%C3%A9s",
+          "image_type": "webp"
+        },
+        {
+          "name": "Incarnate Devotion",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/d/d0/Incarnate_Devotion.png/revision/latest?cb=20230831180651",
+          "wiki": "https://blasphemous.fandom.com/wiki/Incarnate_Devotion",
+          "image_type": "webp"
+        },
+        {
+          "name": "Lesmes, Incorrupt Sacristan",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/9/9c/Lesmes%2C_Incorrupt_Sacristan.png/revision/latest?cb=20230831115311",
+          "wiki": "https://blasphemous.fandom.com/wiki/Lesmes,_Incorrupt_Sacristan",
+          "image_type": "webp"
+        },
+        {
+          "name": "Odón of the Confraternity of Salt",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/a/ac/Od%C3%B3n_of_the_Confraternity_of_Salt.png/revision/latest?cb=20230831123323",
+          "wiki": "https://blasphemous.fandom.com/wiki/Od%C3%B3n_of_the_Confraternity_of_Salt",
+          "image_type": "webp"
+        },
+        {
+          "name": "Orospina, Lady Embroiderer",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/6/66/Orospina%2C_Lady_Embroiderer.png/revision/latest?cb=20230830231640",
+          "wiki": "https://blasphemous.fandom.com/wiki/Orospina,_Lady_Embroiderer",
+          "image_type": "webp"
+        },
+        {
+          "name": "Sor Cautiva Del Silencio",
+          "image": null,
+          "wiki": "https://blasphemous.fandom.com/wiki/Sor_Cautiva_Del_Silencio",
+          "image_type": null
+        },
+        {
+          "name": "Svsona, Fermosa Fembra",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/f/f3/Svsona%2C_Fermosa_Fembra.png/revision/latest?cb=20230831140110",
+          "wiki": "https://blasphemous.fandom.com/wiki/Svsona,_Fermosa_Fembra",
+          "image_type": "webp"
+        },
+        {
+          "name": "Sínodo, Hymn of the Thousand Voices",
+          "image": "https://static.wikia.nocookie.net/blasphemous/images/7/75/S%C3%ADnodo%2C_Hymn_of_the_Thousand_Voices.png/revision/latest?cb=20230831124146",
+          "wiki": "https://blasphemous.fandom.com/wiki/S%C3%ADnodo,_Hymn_of_the_Thousand_Voices",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "nioh",
+      "name": "Nioh",
+      "source": "https://nioh.fandom.com",
+      "bosses": [
+        {
+          "name": "Date Masamune",
+          "image": "https://static.wikia.nocookie.net/nioh/images/1/1a/Date_Masamune.gif/revision/latest?cb=20180526170251",
+          "wiki": "https://nioh.fandom.com/wiki/Date_Masamune",
+          "image_type": "webp"
+        },
+        {
+          "name": "Date Shigezane",
+          "image": "https://static.wikia.nocookie.net/nioh/images/8/8b/Date_Shigezane.gif/revision/latest?cb=20180526165828",
+          "wiki": "https://nioh.fandom.com/wiki/Date_Shigezane",
+          "image_type": "webp"
+        },
+        {
+          "name": "Derrick the Executioner",
+          "image": "https://static.wikia.nocookie.net/nioh/images/4/4c/Derrick_the_Executioner.gif/revision/latest?cb=20180525124155",
+          "wiki": "https://nioh.fandom.com/wiki/Derrick_the_Executioner",
+          "image_type": "webp"
+        },
+        {
+          "name": "Edward Kelley",
+          "image": "https://static.wikia.nocookie.net/nioh/images/6/6d/Edward_Kelley.gif/revision/latest?cb=20180526145359",
+          "wiki": "https://nioh.fandom.com/wiki/Edward_Kelley",
+          "image_type": "webp"
+        },
+        {
+          "name": "Gasha-Dokuro",
+          "image": "https://static.wikia.nocookie.net/nioh/images/3/31/Gasha-Dokuro.gif/revision/latest?cb=20180525123419",
+          "wiki": "https://nioh.fandom.com/wiki/Gasha-Dokuro",
+          "image_type": "webp"
+        },
+        {
+          "name": "Giant Toad",
+          "image": "https://static.wikia.nocookie.net/nioh/images/8/86/Giant_Toad.gif/revision/latest?cb=20180525124312",
+          "wiki": "https://nioh.fandom.com/wiki/Giant_Toad",
+          "image_type": "webp"
+        },
+        {
+          "name": "Great Centipede",
+          "image": "https://static.wikia.nocookie.net/nioh/images/2/2c/Great_Centipede.gif/revision/latest?cb=20180525124304",
+          "wiki": "https://nioh.fandom.com/wiki/Great_Centipede",
+          "image_type": "webp"
+        },
+        {
+          "name": "Hattori Hanzo",
+          "image": "https://static.wikia.nocookie.net/nioh/images/e/ed/Hattori_Hanzo.gif/revision/latest?cb=20180526145532",
+          "wiki": "https://nioh.fandom.com/wiki/Hattori_Hanzo",
+          "image_type": "webp"
+        },
+        {
+          "name": "Hino-Enma",
+          "image": "https://static.wikia.nocookie.net/nioh/images/9/98/Hino-Enma.gif/revision/latest?cb=20180525164633",
+          "wiki": "https://nioh.fandom.com/wiki/Hino-Enma",
+          "image_type": "webp"
+        },
+        {
+          "name": "Honda Tadakatsu",
+          "image": "https://static.wikia.nocookie.net/nioh/images/6/67/Honda_Tadakatsu.gif/revision/latest?cb=20180526152303",
+          "wiki": "https://nioh.fandom.com/wiki/Honda_Tadakatsu",
+          "image_type": "webp"
+        },
+        {
+          "name": "Hozoin Inei",
+          "image": "https://static.wikia.nocookie.net/nioh/images/c/cb/Hozoin_Inei.gif/revision/latest?cb=20180526152334",
+          "wiki": "https://nioh.fandom.com/wiki/Hozoin_Inei",
+          "image_type": "webp"
+        },
+        {
+          "name": "Hundred Eyes",
+          "image": "https://static.wikia.nocookie.net/nioh/images/4/4a/Hundred_Eyes.gif/revision/latest?cb=20180525124255",
+          "wiki": "https://nioh.fandom.com/wiki/Hundred_Eyes",
+          "image_type": "webp"
+        },
+        {
+          "name": "Ii Naomasa",
+          "image": "https://static.wikia.nocookie.net/nioh/images/e/e5/Ii_Naomasa.gif/revision/latest?cb=20180526145630",
+          "wiki": "https://nioh.fandom.com/wiki/Ii_Naomasa",
+          "image_type": "webp"
+        },
+        {
+          "name": "Ishida Mitsunari",
+          "image": "https://static.wikia.nocookie.net/nioh/images/0/01/Ishida_Mitsunari.gif/revision/latest?cb=20180525204544",
+          "wiki": "https://nioh.fandom.com/wiki/Ishida_Mitsunari",
+          "image_type": "webp"
+        },
+        {
+          "name": "Jin Hayabusa",
+          "image": "https://static.wikia.nocookie.net/nioh/images/a/a2/Jin_Hayabusa_and_William_Adams.jpg/revision/latest?cb=20190116195558",
+          "wiki": "https://nioh.fandom.com/wiki/Jin_Hayabusa",
+          "image_type": "webp"
+        },
+        {
+          "name": "Joro-Gumo",
+          "image": "https://static.wikia.nocookie.net/nioh/images/4/43/Joro-Gumo.gif/revision/latest?cb=20180525124248",
+          "wiki": "https://nioh.fandom.com/wiki/Joro-Gumo",
+          "image_type": "webp"
+        },
+        {
+          "name": "Katakura Shigenaga",
+          "image": "https://static.wikia.nocookie.net/nioh/images/2/26/Katakura_Shigenaga.gif/revision/latest?cb=20180526154416",
+          "wiki": "https://nioh.fandom.com/wiki/Katakura_Shigenaga",
+          "image_type": "webp"
+        },
+        {
+          "name": "Maria",
+          "image": "https://static.wikia.nocookie.net/nioh/images/9/9e/Maria.gif/revision/latest?cb=20180526154132",
+          "wiki": "https://nioh.fandom.com/wiki/Maria",
+          "image_type": "webp"
+        },
+        {
+          "name": "Marume Nagayoshi",
+          "image": "https://static.wikia.nocookie.net/nioh/images/1/1a/Marume_Nagayoshi.gif/revision/latest?cb=20180526152404",
+          "wiki": "https://nioh.fandom.com/wiki/Marume_Nagayoshi",
+          "image_type": "webp"
+        },
+        {
+          "name": "Miyamoto Musashi",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Miyamoto_Musashi",
+          "image_type": null
+        },
+        {
+          "name": "Nine-Tailed Fox",
+          "image": "https://static.wikia.nocookie.net/nioh/images/b/b3/Nine-Tailed_Fox.gif/revision/latest?cb=20180525124144",
+          "wiki": "https://nioh.fandom.com/wiki/Nine-Tailed_Fox",
+          "image_type": "webp"
+        },
+        {
+          "name": "Nue",
+          "image": "https://static.wikia.nocookie.net/nioh/images/3/32/Nue.gif/revision/latest?cb=20180525124243",
+          "wiki": "https://nioh.fandom.com/wiki/Nue",
+          "image_type": "webp"
+        },
+        {
+          "name": "Obsidian Samurai",
+          "image": "https://static.wikia.nocookie.net/nioh/images/6/68/Obsidian_Samurai.gif/revision/latest?cb=20180526170730",
+          "wiki": "https://nioh.fandom.com/wiki/Obsidian_Samurai",
+          "image_type": "webp"
+        },
+        {
+          "name": "Oda Nobunaga",
+          "image": "https://static.wikia.nocookie.net/nioh/images/8/82/Oda_Nobunaga.gif/revision/latest?cb=20180526170717",
+          "wiki": "https://nioh.fandom.com/wiki/Oda_Nobunaga",
+          "image_type": "webp"
+        },
+        {
+          "name": "Ogress",
+          "image": "https://static.wikia.nocookie.net/nioh/images/8/8f/Ogress.gif/revision/latest?cb=20180525124234",
+          "wiki": "https://nioh.fandom.com/wiki/Ogress",
+          "image_type": "webp"
+        },
+        {
+          "name": "Okatsu",
+          "image": "https://static.wikia.nocookie.net/nioh/images/8/87/Okatsu.gif/revision/latest?cb=20180526150013",
+          "wiki": "https://nioh.fandom.com/wiki/Okatsu",
+          "image_type": "webp"
+        },
+        {
+          "name": "Onmoraki",
+          "image": "https://static.wikia.nocookie.net/nioh/images/e/e6/Onmoraki.gif/revision/latest?cb=20180525124131",
+          "wiki": "https://nioh.fandom.com/wiki/Onmoraki",
+          "image_type": "webp"
+        },
+        {
+          "name": "Onryoki",
+          "image": "https://static.wikia.nocookie.net/nioh/images/3/30/Onryoki.gif/revision/latest?cb=20180525125425",
+          "wiki": "https://nioh.fandom.com/wiki/Onryoki",
+          "image_type": "webp"
+        },
+        {
+          "name": "Otani Yoshitsugu",
+          "image": "https://static.wikia.nocookie.net/nioh/images/5/55/Otani_Yoshitsugu.gif/revision/latest?cb=20180526150039",
+          "wiki": "https://nioh.fandom.com/wiki/Otani_Yoshitsugu",
+          "image_type": "webp"
+        },
+        {
+          "name": "Ryunoshin",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Ryunoshin",
+          "image_type": null
+        },
+        {
+          "name": "Saika Magoichi",
+          "image": "https://static.wikia.nocookie.net/nioh/images/f/fb/Saika_Magoichi.gif/revision/latest?cb=20180526150124",
+          "wiki": "https://nioh.fandom.com/wiki/Saika_Magoichi",
+          "image_type": "webp"
+        },
+        {
+          "name": "Sakata Kintoki",
+          "image": "https://static.wikia.nocookie.net/nioh/images/d/dc/Sakata_Kintoki.gif/revision/latest?cb=20180526150145",
+          "wiki": "https://nioh.fandom.com/wiki/Sakata_Kintoki",
+          "image_type": "webp"
+        },
+        {
+          "name": "Sanada Yukimura",
+          "image": "https://static.wikia.nocookie.net/nioh/images/d/d4/Sanada_Yukimura.gif/revision/latest?cb=20180526154034",
+          "wiki": "https://nioh.fandom.com/wiki/Sanada_Yukimura",
+          "image_type": "webp"
+        },
+        {
+          "name": "Sarutobi Sasuke",
+          "image": "https://static.wikia.nocookie.net/nioh/images/3/3f/Sarutobi_Sasuke.gif/revision/latest?cb=20180526153737",
+          "wiki": "https://nioh.fandom.com/wiki/Sarutobi_Sasuke",
+          "image_type": "webp"
+        },
+        {
+          "name": "Sasaki Kojiro",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Sasaki_Kojiro",
+          "image_type": null
+        },
+        {
+          "name": "Shima Sakon",
+          "image": "https://static.wikia.nocookie.net/nioh/images/5/5e/Shima_Sakon.gif/revision/latest?cb=20180526150321",
+          "wiki": "https://nioh.fandom.com/wiki/Shima_Sakon",
+          "image_type": "webp"
+        },
+        {
+          "name": "Tachibana Muneshige",
+          "image": "https://static.wikia.nocookie.net/nioh/images/4/49/Tachibana_Muneshige.gif/revision/latest?cb=20180526150411",
+          "wiki": "https://nioh.fandom.com/wiki/Tachibana_Muneshige",
+          "image_type": "webp"
+        },
+        {
+          "name": "Toyotomi Hideyori",
+          "image": "https://static.wikia.nocookie.net/nioh/images/6/6f/Toyotomi_Hideyori.gif/revision/latest?cb=20180526153257",
+          "wiki": "https://nioh.fandom.com/wiki/Toyotomi_Hideyori",
+          "image_type": "webp"
+        },
+        {
+          "name": "Umi-Bozu",
+          "image": "https://static.wikia.nocookie.net/nioh/images/b/b5/Umi-Bozu.gif/revision/latest?cb=20180525124224",
+          "wiki": "https://nioh.fandom.com/wiki/Umi-Bozu",
+          "image_type": "webp"
+        },
+        {
+          "name": "White Tiger",
+          "image": "https://static.wikia.nocookie.net/nioh/images/1/1d/White_Tiger.gif/revision/latest?cb=20180525124218",
+          "wiki": "https://nioh.fandom.com/wiki/White_Tiger",
+          "image_type": "webp"
+        },
+        {
+          "name": "Yagyu Sekishusai",
+          "image": "https://static.wikia.nocookie.net/nioh/images/c/c7/Yagyu_Sekishusai.gif/revision/latest?cb=20180527103142",
+          "wiki": "https://nioh.fandom.com/wiki/Yagyu_Sekishusai",
+          "image_type": "webp"
+        },
+        {
+          "name": "Yamata-no-Orochi",
+          "image": "https://static.wikia.nocookie.net/nioh/images/a/a1/Yamata-no-Orochi.gif/revision/latest?cb=20180525124213",
+          "wiki": "https://nioh.fandom.com/wiki/Yamata-no-Orochi",
+          "image_type": "webp"
+        },
+        {
+          "name": "Yuki-Onna",
+          "image": "https://static.wikia.nocookie.net/nioh/images/e/e2/Yuki-Onna.gif/revision/latest?cb=20180525124203",
+          "wiki": "https://nioh.fandom.com/wiki/Yuki-Onna",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "nioh-2",
+      "name": "Nioh 2",
+      "source": "https://nioh.fandom.com",
+      "bosses": [
+        {
+          "name": "Akechi Mitsuhide",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Akechi_Mitsuhide_(Nioh_2)",
+          "image_type": null
+        },
+        {
+          "name": "Ancient Nyotengu",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Ancient_Nyotengu",
+          "image_type": null
+        },
+        {
+          "name": "Ashikaga Yoshiteru",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Ashikaga_Yoshiteru_(Nioh_2)",
+          "image_type": null
+        },
+        {
+          "name": "Ashiya Doman",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Ashiya_Doman",
+          "image_type": null
+        },
+        {
+          "name": "Azai Nagamasa",
+          "image": "https://static.wikia.nocookie.net/nioh/images/1/16/Azai_Nagamasa.png/revision/latest?cb=20250102203704",
+          "wiki": "https://nioh.fandom.com/wiki/Azai_Nagamasa",
+          "image_type": "webp"
+        },
+        {
+          "name": "Benkei",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Benkei",
+          "image_type": null
+        },
+        {
+          "name": "Daidara Bocchi",
+          "image": "https://static.wikia.nocookie.net/nioh/images/c/cb/Daidara_Bocchi.png/revision/latest?cb=20250106213638",
+          "wiki": "https://nioh.fandom.com/wiki/Daidara_Bocchi",
+          "image_type": "webp"
+        },
+        {
+          "name": "Enenra",
+          "image": "https://static.wikia.nocookie.net/nioh/images/8/8b/Enenra.png/revision/latest?cb=20250102201917",
+          "wiki": "https://nioh.fandom.com/wiki/Enenra",
+          "image_type": "webp"
+        },
+        {
+          "name": "Gamo Ujisato",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Gamo_Ujisato",
+          "image_type": null
+        },
+        {
+          "name": "Giant Toad",
+          "image": "https://static.wikia.nocookie.net/nioh/images/a/af/Giant_Toad_2.png/revision/latest?cb=20250105204412",
+          "wiki": "https://nioh.fandom.com/wiki/Giant_Toad",
+          "image_type": "webp"
+        },
+        {
+          "name": "Gozuki",
+          "image": "https://static.wikia.nocookie.net/nioh/images/2/20/Gozuki.png/revision/latest?cb=20250102201448",
+          "wiki": "https://nioh.fandom.com/wiki/Gozuki",
+          "image_type": "webp"
+        },
+        {
+          "name": "Gyuki",
+          "image": "https://static.wikia.nocookie.net/nioh/images/d/d7/Gyuki.png/revision/latest?cb=20250103211032",
+          "wiki": "https://nioh.fandom.com/wiki/Gyuki",
+          "image_type": "webp"
+        },
+        {
+          "name": "Hachisuka Koroku",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Hachisuka_Koroku",
+          "image_type": null
+        },
+        {
+          "name": "Hattori Hanzo",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Hattori_Hanzo",
+          "image_type": null
+        },
+        {
+          "name": "Honda Tadakatsu",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Honda_Tadakatsu",
+          "image_type": null
+        },
+        {
+          "name": "Imagawa Yoshimoto",
+          "image": "https://static.wikia.nocookie.net/nioh/images/c/c8/Imagawa_Yoshimoto.png/revision/latest?cb=20250102202152",
+          "wiki": "https://nioh.fandom.com/wiki/Imagawa_Yoshimoto",
+          "image_type": "webp"
+        },
+        {
+          "name": "Kamaitachi",
+          "image": "https://static.wikia.nocookie.net/nioh/images/4/4c/Kamaitachi.png/revision/latest?cb=20250102202307",
+          "wiki": "https://nioh.fandom.com/wiki/Kamaitachi",
+          "image_type": "webp"
+        },
+        {
+          "name": "Kasha",
+          "image": "https://static.wikia.nocookie.net/nioh/images/c/c7/Kasha.png/revision/latest?cb=20250103211145",
+          "wiki": "https://nioh.fandom.com/wiki/Kasha",
+          "image_type": "webp"
+        },
+        {
+          "name": "Kato Danzo",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Kato_Danzo",
+          "image_type": null
+        },
+        {
+          "name": "Kukai",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Kukai",
+          "image_type": null
+        },
+        {
+          "name": "Lady Osakabe",
+          "image": "https://static.wikia.nocookie.net/nioh/images/c/cc/Lady_Osakabe.png/revision/latest?cb=20250104182313",
+          "wiki": "https://nioh.fandom.com/wiki/Lady_Osakabe",
+          "image_type": "webp"
+        },
+        {
+          "name": "Lightning Gods of Yomi",
+          "image": "https://static.wikia.nocookie.net/nioh/images/2/2e/Lightning_Gods_of_Yomi.png/revision/latest?cb=20250106210650",
+          "wiki": "https://nioh.fandom.com/wiki/Lightning_Gods_of_Yomi",
+          "image_type": "webp"
+        },
+        {
+          "name": "Maeda Keiji",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Maeda_Keiji",
+          "image_type": null
+        },
+        {
+          "name": "Maeda Toshiie",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Maeda_Toshiie",
+          "image_type": null
+        },
+        {
+          "name": "Magara Naotaka",
+          "image": "https://static.wikia.nocookie.net/nioh/images/b/be/Magara_Naotaka.png/revision/latest?cb=20250102203545",
+          "wiki": "https://nioh.fandom.com/wiki/Magara_Naotaka",
+          "image_type": "webp"
+        },
+        {
+          "name": "Matsunaga Hisahide",
+          "image": "https://static.wikia.nocookie.net/nioh/images/f/f7/Matsunaga_Hisahide.png/revision/latest?cb=20180518211848",
+          "wiki": "https://nioh.fandom.com/wiki/Matsunaga_Hisahide",
+          "image_type": "webp"
+        },
+        {
+          "name": "Mezuki",
+          "image": "https://static.wikia.nocookie.net/nioh/images/8/85/Mezuki.png/revision/latest?cb=20250102201753",
+          "wiki": "https://nioh.fandom.com/wiki/Mezuki",
+          "image_type": "webp"
+        },
+        {
+          "name": "Minamoto no Yorimitsu",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Minamoto_no_Yorimitsu",
+          "image_type": null
+        },
+        {
+          "name": "Minamoto no Yoshitsune",
+          "image": "https://static.wikia.nocookie.net/nioh/images/f/fb/Minamoto_no_Yoshitsune_Profile.png/revision/latest?cb=20260221141945",
+          "wiki": "https://nioh.fandom.com/wiki/Minamoto_no_Yoshitsune",
+          "image_type": "webp"
+        },
+        {
+          "name": "Mumyo",
+          "image": "https://static.wikia.nocookie.net/nioh/images/d/d6/Mumyo.jpg/revision/latest?cb=20250104190345",
+          "wiki": "https://nioh.fandom.com/wiki/Mumyo",
+          "image_type": "webp"
+        },
+        {
+          "name": "Nasu no Yoichi",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Nasu_no_Yoichi",
+          "image_type": null
+        },
+        {
+          "name": "Nightmare Bringer",
+          "image": "https://static.wikia.nocookie.net/nioh/images/0/0e/Nightmare_Bringer.png/revision/latest?cb=20250106211339",
+          "wiki": "https://nioh.fandom.com/wiki/Nightmare_Bringer",
+          "image_type": "webp"
+        },
+        {
+          "name": "Nue",
+          "image": "https://static.wikia.nocookie.net/nioh/images/5/55/Nue_2.png/revision/latest?cb=20250105203732",
+          "wiki": "https://nioh.fandom.com/wiki/Nue_(Nioh_2)",
+          "image_type": "webp"
+        },
+        {
+          "name": "Oda Nobunaga",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Oda_Nobunaga_(Nioh_2)",
+          "image_type": null
+        },
+        {
+          "name": "Onryoki",
+          "image": "https://static.wikia.nocookie.net/nioh/images/7/7e/Onryoki_2.png/revision/latest?cb=20250106214135",
+          "wiki": "https://nioh.fandom.com/wiki/Onryoki",
+          "image_type": "webp"
+        },
+        {
+          "name": "Otakemaru",
+          "image": "https://static.wikia.nocookie.net/nioh/images/2/25/Otakemaru-Intro.jpg/revision/latest?cb=20250104182801",
+          "wiki": "https://nioh.fandom.com/wiki/Otakemaru",
+          "image_type": "webp"
+        },
+        {
+          "name": "Ren Hayabusa",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Ren_Hayabusa",
+          "image_type": null
+        },
+        {
+          "name": "Ryomen Sukuna",
+          "image": "https://static.wikia.nocookie.net/nioh/images/1/17/Ryomen-Sukuna.png/revision/latest?cb=20250103211257",
+          "wiki": "https://nioh.fandom.com/wiki/Ryomen_Sukuna",
+          "image_type": "webp"
+        },
+        {
+          "name": "Saika Magoichi",
+          "image": "https://static.wikia.nocookie.net/nioh/images/a/a8/Saika_Magoichi_2.png/revision/latest?cb=20250103210505",
+          "wiki": "https://nioh.fandom.com/wiki/Saika_Magoichi_(Nioh_2)",
+          "image_type": "webp"
+        },
+        {
+          "name": "Saito Toshimitsu",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Saito_Toshimitsu",
+          "image_type": null
+        },
+        {
+          "name": "Saito Yoshitatsu",
+          "image": "https://static.wikia.nocookie.net/nioh/images/b/b2/Saito_Yoshitatsu.png/revision/latest?cb=20250102202644",
+          "wiki": "https://nioh.fandom.com/wiki/Saito_Yoshitatsu",
+          "image_type": "webp"
+        },
+        {
+          "name": "Sakata Kintoki",
+          "image": "https://static.wikia.nocookie.net/nioh/images/8/8d/Sakata_Kintoki.png/revision/latest?cb=20180518215222",
+          "wiki": "https://nioh.fandom.com/wiki/Sakata_Kintoki_(Nioh_2)",
+          "image_type": "webp"
+        },
+        {
+          "name": "Shibata Katsuie",
+          "image": "https://static.wikia.nocookie.net/nioh/images/d/de/Shibata_Katsuie.png/revision/latest?cb=20250103211746",
+          "wiki": "https://nioh.fandom.com/wiki/Shibata_Katsuie",
+          "image_type": "webp"
+        },
+        {
+          "name": "Shisenin Kosen",
+          "image": "https://static.wikia.nocookie.net/nioh/images/b/b4/Shisenin_Kosen.jpg/revision/latest?cb=20191125051010",
+          "wiki": "https://nioh.fandom.com/wiki/Shisenin_Kosen",
+          "image_type": "webp"
+        },
+        {
+          "name": "Shuten Doji",
+          "image": "https://static.wikia.nocookie.net/nioh/images/a/a1/Shuten-Doji.png/revision/latest?cb=20250104182240",
+          "wiki": "https://nioh.fandom.com/wiki/Shuten_Doji",
+          "image_type": "webp"
+        },
+        {
+          "name": "Taira no Kagekiyo",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Taira_no_Kagekiyo",
+          "image_type": null
+        },
+        {
+          "name": "Tatarimokke",
+          "image": "https://static.wikia.nocookie.net/nioh/images/6/64/Tatarimokke.png/revision/latest?cb=20250102203028",
+          "wiki": "https://nioh.fandom.com/wiki/Tatarimokke",
+          "image_type": "webp"
+        },
+        {
+          "name": "Tate Eboshi",
+          "image": "https://static.wikia.nocookie.net/nioh/images/f/fa/Tate_Eboshi.png/revision/latest?cb=20250106211143",
+          "wiki": "https://nioh.fandom.com/wiki/Tate_Eboshi",
+          "image_type": "webp"
+        },
+        {
+          "name": "Tokichiro",
+          "image": "https://static.wikia.nocookie.net/nioh/images/6/63/Tokichiro_Twilight.png/revision/latest?cb=20250103211924",
+          "wiki": "https://nioh.fandom.com/wiki/Tokichiro",
+          "image_type": "webp"
+        },
+        {
+          "name": "Tsuchigumo",
+          "image": "https://static.wikia.nocookie.net/nioh/images/5/57/Tsuchigumo.png/revision/latest?cb=20250105204214",
+          "wiki": "https://nioh.fandom.com/wiki/Tsuchigumo",
+          "image_type": "webp"
+        },
+        {
+          "name": "Tsukahara Bokuden",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Tsukahara_Bokuden",
+          "image_type": null
+        },
+        {
+          "name": "Uminyudo",
+          "image": "https://static.wikia.nocookie.net/nioh/images/d/de/Uminyudo.png/revision/latest?cb=20250105203140",
+          "wiki": "https://nioh.fandom.com/wiki/Uminyudo",
+          "image_type": "webp"
+        },
+        {
+          "name": "White Tiger",
+          "image": "https://static.wikia.nocookie.net/nioh/images/3/3f/White_Tiger_2.png/revision/latest?cb=20250106210504",
+          "wiki": "https://nioh.fandom.com/wiki/White_Tiger_(Nioh_2)",
+          "image_type": "webp"
+        },
+        {
+          "name": "William",
+          "image": "https://static.wikia.nocookie.net/nioh/images/4/44/William_2.png/revision/latest?cb=20250104184441",
+          "wiki": "https://nioh.fandom.com/wiki/William_(Nioh_2)",
+          "image_type": "webp"
+        },
+        {
+          "name": "Yasuke",
+          "image": null,
+          "wiki": "https://nioh.fandom.com/wiki/Yasuke_(Nioh_2)",
+          "image_type": null
+        },
+        {
+          "name": "Yatsu-No-Kami",
+          "image": "https://static.wikia.nocookie.net/nioh/images/c/c5/Yatsu-no-Kami.png/revision/latest?cb=20250102202102",
+          "wiki": "https://nioh.fandom.com/wiki/Yatsu-No-Kami",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "black-myth-wukong",
+      "name": "Black Myth: Wukong",
+      "source": "https://blackmythwukong.fandom.com",
+      "bosses": [
+        {
+          "name": "Bishui Golden-Eyed Beast",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/9/9b/Bishui_Golden-Eyed_Beast.jpg/revision/latest?cb=20240910171547",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Bishui_Golden-Eyed_Beast",
+          "image_type": "webp"
+        },
+        {
+          "name": "Black Bear Guai",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/0/01/Black_Bear_Guai.jpg/revision/latest?cb=20240820174052",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Black_Bear_Guai",
+          "image_type": "webp"
+        },
+        {
+          "name": "Black Loong",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/2/2d/Black_Loong.jpg/revision/latest?cb=20240921052531",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Black_Loong",
+          "image_type": "webp"
+        },
+        {
+          "name": "Black Wind King",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/b/b0/Black_Wind_King.jpg/revision/latest?cb=20240820170738",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Black_Wind_King",
+          "image_type": "webp"
+        },
+        {
+          "name": "Captain Wise-Voice",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/4/45/Captain_Wise-Voice.jpg/revision/latest?cb=20240826213728",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Captain_Wise-Voice",
+          "image_type": "webp"
+        },
+        {
+          "name": "Cyan Loong",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/8/83/Cyan_Loong.jpg/revision/latest?cb=20240823153841",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Cyan_Loong",
+          "image_type": "webp"
+        },
+        {
+          "name": "Elder Jinchi",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/2/23/Elder_Jinchi.jpg/revision/latest?cb=20240821095110",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Elder_Jinchi",
+          "image_type": "webp"
+        },
+        {
+          "name": "Erlang, the Sacred Divinity",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/d/de/Erlang%2C_the_Sacred_Divinity.jpg/revision/latest?cb=20240913150931",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Erlang,_the_Sacred_Divinity",
+          "image_type": "webp"
+        },
+        {
+          "name": "Fuban",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/2/23/Fuban.jpg/revision/latest?cb=20240824215948",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Fuban",
+          "image_type": "webp"
+        },
+        {
+          "name": "Giant Shigandang",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/6/61/Giant_Shigandang.jpg/revision/latest?cb=20240912171709",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Giant_Shigandang",
+          "image_type": "webp"
+        },
+        {
+          "name": "Hundred-Eyed Daoist Master",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/b/bd/Hundred-Eyed_Daoist_Master.jpg/revision/latest?cb=20240907221007",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Hundred-Eyed_Daoist_Master",
+          "image_type": "webp"
+        },
+        {
+          "name": "Kang-Jin Loong",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/c/c3/Kang-Jin_Loong.jpg/revision/latest?cb=20240825181619",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Kang-Jin_Loong",
+          "image_type": "webp"
+        },
+        {
+          "name": "Kang-Jin Star",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/e/e4/Kang-Jin_Star.jpg/revision/latest?cb=20240827193402",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Kang-Jin_Star",
+          "image_type": "webp"
+        },
+        {
+          "name": "Keeper of the Flaming Mountains",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/8/87/Keeper_of_the_Flaming_Mountains.jpg/revision/latest?cb=20240910125118",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Keeper_of_the_Flaming_Mountains",
+          "image_type": "webp"
+        },
+        {
+          "name": "Lingxuzi",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/1/17/Lingxuzi.jpg/revision/latest?cb=20240820114803",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Lingxuzi",
+          "image_type": "webp"
+        },
+        {
+          "name": "Red Boy",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/c/c0/Red_Boy.jpg/revision/latest?cb=20240911142445",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Red_Boy",
+          "image_type": "webp"
+        },
+        {
+          "name": "Red Loong",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/7/75/Red_Loong.jpg/revision/latest?cb=20240821160753",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Red_Loong",
+          "image_type": "webp"
+        },
+        {
+          "name": "Shigandang",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/6/6c/Shigandang.jpg/revision/latest?cb=20240823191446",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Shigandang",
+          "image_type": "webp"
+        },
+        {
+          "name": "Stone Monkey",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/4/4e/Stone_Monkey.jpg/revision/latest?cb=20240913125109",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Stone_Monkey",
+          "image_type": "webp"
+        },
+        {
+          "name": "Stone Vanguard",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/f/f3/Stone_Vanguard.jpg/revision/latest?cb=20240823183653",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Stone_Vanguard",
+          "image_type": "webp"
+        },
+        {
+          "name": "Supreme Celestial Inspector",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/f/f2/Supreme_Celestial_Inspector.jpg/revision/latest?cb=20240911155411",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Supreme_Celestial_Inspector",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Duskveil",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/c/ce/The_Duskveil.jpg/revision/latest?cb=20240906202611",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/The_Duskveil",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Four Heavenly Kings",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/b/b1/The_Four_Heavenly_Kings.jpg/revision/latest?cb=20240913152220",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/The_Four_Heavenly_Kings",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Great Sage's Broken Shell",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/e/e3/The_Great_Sage%27s_Broken_Shell.jpg/revision/latest?cb=20240913125931",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/The_Great_Sage%27s_Broken_Shell",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Scorpionlord",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/4/40/The_Scorpionlord.jpg/revision/latest?cb=20240906192003",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/The_Scorpionlord",
+          "image_type": "webp"
+        },
+        {
+          "name": "Tiger Vanguard",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/0/00/Tiger_Vanguard.jpg/revision/latest?cb=20240822223903",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Tiger_Vanguard",
+          "image_type": "webp"
+        },
+        {
+          "name": "Violet Spider",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/f/f9/Violet_Spider.jpg/revision/latest?cb=20240904215432",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Violet_Spider",
+          "image_type": "webp"
+        },
+        {
+          "name": "Whiteclad Noble",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/4/46/Whiteclad_Noble.jpg/revision/latest?cb=20240820140111",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Whiteclad_Noble",
+          "image_type": "webp"
+        },
+        {
+          "name": "Yaksha King",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/b/b0/Yaksha_King.jpg/revision/latest?cb=20240911142814",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Yaksha_King",
+          "image_type": "webp"
+        },
+        {
+          "name": "Yellow Loong",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/d/d4/Yellow_Loong.jpg/revision/latest?cb=20240921053621",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Yellow_Loong",
+          "image_type": "webp"
+        },
+        {
+          "name": "Yellow Wind Sage",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/4/40/Yellow_Wind_Sage.jpg/revision/latest?cb=20240824223214",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Yellow_Wind_Sage",
+          "image_type": "webp"
+        },
+        {
+          "name": "Yellowbrow",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/9/9d/Yellowbrow.jpg/revision/latest?cb=20240830164804",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Yellowbrow",
+          "image_type": "webp"
+        },
+        {
+          "name": "Yin-Yang Fish",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/f/f3/Yin-Yang_Fish.jpg/revision/latest?cb=20240910130349",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Yin-Yang_Fish",
+          "image_type": "webp"
+        },
+        {
+          "name": "Zhu Bajie",
+          "image": "https://static.wikia.nocookie.net/blackmythwukong/images/6/6a/Zhu_Bajie.jpg/revision/latest?cb=20240903212517",
+          "wiki": "https://blackmythwukong.fandom.com/wiki/Zhu_Bajie",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "god-of-war-2018",
+      "name": "God of War (2018)",
+      "source": "https://godofwar.fandom.com",
+      "bosses": [
+        {
+          "name": "Baldur",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/f/f0/Baldur2.png/revision/latest?cb=20230219143256",
+          "wiki": "https://godofwar.fandom.com/wiki/Baldur",
+          "image_type": "webp"
+        },
+        {
+          "name": "Brenna Dauði",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/d/d3/FezfGXTWQAIJYgB.jpeg/revision/latest?cb=20230107113107",
+          "wiki": "https://godofwar.fandom.com/wiki/Brenna_Dau%C3%B0i",
+          "image_type": "webp"
+        },
+        {
+          "name": "Dauði Hamarr",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/c/c0/God_of_War_20180518163519.jpg/revision/latest?cb=20180519040209",
+          "wiki": "https://godofwar.fandom.com/wiki/Dau%C3%B0i_Hamarr",
+          "image_type": "webp"
+        },
+        {
+          "name": "Dauði Kaupmaðr",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/4/44/Daudi-Kaupmadr.png/revision/latest?cb=20180425002320",
+          "wiki": "https://godofwar.fandom.com/wiki/Dau%C3%B0i_Kaupma%C3%B0r",
+          "image_type": "webp"
+        },
+        {
+          "name": "Dauði Munr",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/7/72/Dau%C3%B0i_Munr.jpg/revision/latest?cb=20250711105132",
+          "wiki": "https://godofwar.fandom.com/wiki/Dau%C3%B0i_Munr",
+          "image_type": "webp"
+        },
+        {
+          "name": "Eir",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/5/5a/Scre239482o.png/revision/latest?cb=20240102131748",
+          "wiki": "https://godofwar.fandom.com/wiki/Eir",
+          "image_type": "webp"
+        },
+        {
+          "name": "Geirdriful",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/1/15/FlNijZvXoAA1jca.jpeg/revision/latest?cb=20230105103910",
+          "wiki": "https://godofwar.fandom.com/wiki/Geirdriful",
+          "image_type": "webp"
+        },
+        {
+          "name": "Grendel of the Ashes",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/1/14/God_of_War_20180520164246.jpg/revision/latest?cb=20180521005708",
+          "wiki": "https://godofwar.fandom.com/wiki/Grendel_of_the_Ashes",
+          "image_type": "webp"
+        },
+        {
+          "name": "Grendel of the Frost",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/6/65/God_of_War_20180520164452.jpg/revision/latest?cb=20180521005720",
+          "wiki": "https://godofwar.fandom.com/wiki/Grendel_of_the_Frost",
+          "image_type": "webp"
+        },
+        {
+          "name": "Gunnr",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/0/09/Gunnr_combat.webp/revision/latest?cb=20240217002548",
+          "wiki": "https://godofwar.fandom.com/wiki/Gunnr",
+          "image_type": "webp"
+        },
+        {
+          "name": "Göndul",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/8/88/FlMCaAtXEAA4sas.jpeg/revision/latest?cb=20230105104041",
+          "wiki": "https://godofwar.fandom.com/wiki/G%C3%B6ndul",
+          "image_type": "webp"
+        },
+        {
+          "name": "Hildr",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/1/18/FlL1j72XoAAIInK.jpeg/revision/latest?cb=20230105105629",
+          "wiki": "https://godofwar.fandom.com/wiki/Hildr",
+          "image_type": "webp"
+        },
+        {
+          "name": "Hræzlyr",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/f/f1/Dd6V1mrU0AAxnsH.jpeg/revision/latest?cb=20230110083144",
+          "wiki": "https://godofwar.fandom.com/wiki/Hr%C3%A6zlyr",
+          "image_type": "webp"
+        },
+        {
+          "name": "Járn Fótr",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/f/f7/God_of_War_20180518181603.jpg/revision/latest?cb=20180519040209",
+          "wiki": "https://godofwar.fandom.com/wiki/J%C3%A1rn_F%C3%B3tr",
+          "image_type": "webp"
+        },
+        {
+          "name": "Kara",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/a/aa/FlMCaVLXgAEieRy.jpeg/revision/latest?cb=20230105104050",
+          "wiki": "https://godofwar.fandom.com/wiki/Kara",
+          "image_type": "webp"
+        },
+        {
+          "name": "Magni",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/7/74/Magni-2018.png/revision/latest?cb=20230213150817",
+          "wiki": "https://godofwar.fandom.com/wiki/Magni",
+          "image_type": "webp"
+        },
+        {
+          "name": "Modi",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/4/46/Modi-GOWIV.png/revision/latest?cb=20230213150440",
+          "wiki": "https://godofwar.fandom.com/wiki/Modi",
+          "image_type": "webp"
+        },
+        {
+          "name": "Máttugr Helson",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/0/0a/EvQXngnXcAYzKlx.jpeg/revision/latest?cb=20230105122747",
+          "wiki": "https://godofwar.fandom.com/wiki/M%C3%A1ttugr_Helson",
+          "image_type": "webp"
+        },
+        {
+          "name": "Olrun",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/6/6a/FlL1ji_XoAA3HCL.jpeg/revision/latest?cb=20230105105637",
+          "wiki": "https://godofwar.fandom.com/wiki/Olrun",
+          "image_type": "webp"
+        },
+        {
+          "name": "Róta",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/b/b7/FlNijBzXwAAJiZx.jpeg/revision/latest?cb=20230105103901",
+          "wiki": "https://godofwar.fandom.com/wiki/R%C3%B3ta",
+          "image_type": "webp"
+        },
+        {
+          "name": "Sigrún",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/4/4d/Scr324oi.png/revision/latest?cb=20240102131315",
+          "wiki": "https://godofwar.fandom.com/wiki/Sigr%C3%BAn",
+          "image_type": "webp"
+        },
+        {
+          "name": "Stonebeard King",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/4/4d/God_of_War_20180519151427.jpg/revision/latest?cb=20180521165107",
+          "wiki": "https://godofwar.fandom.com/wiki/Stonebeard_King",
+          "image_type": "webp"
+        },
+        {
+          "name": "Svartáljǫfurr",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/e/ef/FaEhZM-WIAAWOkS.jpg/revision/latest?cb=20230106145553",
+          "wiki": "https://godofwar.fandom.com/wiki/Svart%C3%A1lj%C7%ABfurr",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "god-of-war-ragnarok",
+      "name": "God of War Ragnarök",
+      "source": "https://godofwar.fandom.com",
+      "bosses": [
+        {
+          "name": "Alva",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/7/7a/Fj9zBztWIAAlqq-.jpeg/revision/latest?cb=20230106235028",
+          "wiki": "https://godofwar.fandom.com/wiki/Alva",
+          "image_type": "webp"
+        },
+        {
+          "name": "Beigaðr the Feared",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/3/34/Beigadr.png/revision/latest?cb=20230323205823",
+          "wiki": "https://godofwar.fandom.com/wiki/Beiga%C3%B0r_the_Feared",
+          "image_type": "webp"
+        },
+        {
+          "name": "Bjarg Stormr",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/a/ad/Bjarg_Stormr.jpg/revision/latest?cb=20221128025534",
+          "wiki": "https://godofwar.fandom.com/wiki/Bjarg_Stormr",
+          "image_type": "webp"
+        },
+        {
+          "name": "Blatönn",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/7/77/Blat%C3%B6nn.jpg/revision/latest?cb=20231227043925",
+          "wiki": "https://godofwar.fandom.com/wiki/Blat%C3%B6nn",
+          "image_type": "webp"
+        },
+        {
+          "name": "Blóðugr Steinn",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/0/0a/Steinn.png/revision/latest?cb=20230806022834",
+          "wiki": "https://godofwar.fandom.com/wiki/Bl%C3%B3%C3%B0ugr_Steinn",
+          "image_type": "webp"
+        },
+        {
+          "name": "Brenna Banamaðr",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/b/b9/Fire_Troll_in_Vanaheim.jpg/revision/latest?cb=20230301164758",
+          "wiki": "https://godofwar.fandom.com/wiki/Brenna_Banama%C3%B0r",
+          "image_type": "webp"
+        },
+        {
+          "name": "Bödvar the Fierce",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/b/b6/B%C3%B6dvar.png/revision/latest?cb=20230323210229",
+          "wiki": "https://godofwar.fandom.com/wiki/B%C3%B6dvar_the_Fierce",
+          "image_type": "webp"
+        },
+        {
+          "name": "Crag Jaw",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/0/0d/Luke-starkie-god-of-war-ragnarok-drakes-01.jpg/revision/latest?cb=20240210042228",
+          "wiki": "https://godofwar.fandom.com/wiki/Crag_Jaw",
+          "image_type": "webp"
+        },
+        {
+          "name": "Egil The Oath Guard",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/2/23/Egil_The_Oath_Guard.jpg/revision/latest?cb=20230416043150",
+          "wiki": "https://godofwar.fandom.com/wiki/Egil_The_Oath_Guard",
+          "image_type": "webp"
+        },
+        {
+          "name": "Fiske",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/9/93/Fiske_%28Brighter%29.jpg/revision/latest?cb=20230218073248",
+          "wiki": "https://godofwar.fandom.com/wiki/Fiske",
+          "image_type": "webp"
+        },
+        {
+          "name": "Freya",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/9/95/Capture_d%E2%80%99%C3%A9cran_2023-01-27_%C3%A0_15.03.43.png/revision/latest?cb=20230127142223",
+          "wiki": "https://godofwar.fandom.com/wiki/Freya",
+          "image_type": "webp"
+        },
+        {
+          "name": "Frækni the Zealous",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/b/b8/Fraekni.png/revision/latest?cb=20230323040644",
+          "wiki": "https://godofwar.fandom.com/wiki/Fr%C3%A6kni_the_Zealous",
+          "image_type": "webp"
+        },
+        {
+          "name": "Garm",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/d/d2/Fkc_cIoXoAEljb5.jpeg/revision/latest?cb=20221222145044",
+          "wiki": "https://godofwar.fandom.com/wiki/Garm",
+          "image_type": "webp"
+        },
+        {
+          "name": "Gná",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/3/3f/Capture_d%E2%80%99%C3%A9cran_2023-01-28_%C3%A0_10.55.44.png/revision/latest?cb=20230128105017",
+          "wiki": "https://godofwar.fandom.com/wiki/Gn%C3%A1",
+          "image_type": "webp"
+        },
+        {
+          "name": "Gravel Belly",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/4/41/Gravbell.jpg/revision/latest?cb=20241218174223",
+          "wiki": "https://godofwar.fandom.com/wiki/Gravel_Belly",
+          "image_type": "webp"
+        },
+        {
+          "name": "Grýla",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/e/e5/Gryla.png/revision/latest?cb=20230427205741",
+          "wiki": "https://godofwar.fandom.com/wiki/Gr%C3%BDla",
+          "image_type": "webp"
+        },
+        {
+          "name": "Gulltoppr",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/3/3c/FljVx_rXoAQ0xne.jpeg/revision/latest?cb=20230107131231",
+          "wiki": "https://godofwar.fandom.com/wiki/Gulltoppr",
+          "image_type": "webp"
+        },
+        {
+          "name": "Gölráb of the Ashes",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/3/3d/Stone_Troll_duo.jpg/revision/latest?cb=20230301153735",
+          "wiki": "https://godofwar.fandom.com/wiki/G%C3%B6lr%C3%A1b_of_the_Ashes",
+          "image_type": "webp"
+        },
+        {
+          "name": "Gölráb of the Frost",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/3/3d/Stone_Troll_duo.jpg/revision/latest?cb=20230301153735",
+          "wiki": "https://godofwar.fandom.com/wiki/G%C3%B6lr%C3%A1b_of_the_Frost",
+          "image_type": "webp"
+        },
+        {
+          "name": "Haklangr the Bearded",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/2/25/Haklangr.png/revision/latest?cb=20230323205920",
+          "wiki": "https://godofwar.fandom.com/wiki/Haklangr_the_Bearded",
+          "image_type": "webp"
+        },
+        {
+          "name": "Harðrefill the Callous",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/9/9a/Fkd9lubWYAEBT30.jpeg/revision/latest?cb=20230105090640",
+          "wiki": "https://godofwar.fandom.com/wiki/Har%C3%B0refill_the_Callous",
+          "image_type": "webp"
+        },
+        {
+          "name": "Heimdall",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/b/b9/Capture_d%E2%80%99%C3%A9cran_2023-01-26_%C3%A0_20.40.10.png/revision/latest?cb=20230127120924",
+          "wiki": "https://godofwar.fandom.com/wiki/Heimdall",
+          "image_type": "webp"
+        },
+        {
+          "name": "Hjalti the Stolid",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/2/2c/Fklzn8iXgAIdAm4.jpeg/revision/latest?cb=20230105090207",
+          "wiki": "https://godofwar.fandom.com/wiki/Hjalti_the_Stolid",
+          "image_type": "webp"
+        },
+        {
+          "name": "Hrist",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/7/72/Hrist.png/revision/latest?cb=20240503163603",
+          "wiki": "https://godofwar.fandom.com/wiki/Hrist",
+          "image_type": "webp"
+        },
+        {
+          "name": "Hvítserkr the Bold",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/1/19/FlO44hJXkAE_KCC.jpeg/revision/latest?cb=20230105084005",
+          "wiki": "https://godofwar.fandom.com/wiki/Hv%C3%ADtserkr_the_Bold",
+          "image_type": "webp"
+        },
+        {
+          "name": "Jørgen The Oath Guard",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/f/ff/Jorgen_the_oath_Guard.png/revision/latest?cb=20230414015854",
+          "wiki": "https://godofwar.fandom.com/wiki/J%C3%B8rgen_The_Oath_Guard",
+          "image_type": "webp"
+        },
+        {
+          "name": "King Hrólf Kraki",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/7/72/FnQIJnLWAA0b6DS.jpeg/revision/latest?cb=20230129122035",
+          "wiki": "https://godofwar.fandom.com/wiki/King_Hr%C3%B3lf_Kraki",
+          "image_type": "webp"
+        },
+        {
+          "name": "Miklimunnr",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/3/3a/Miklimunnr.jpg/revision/latest?cb=20221128022808",
+          "wiki": "https://godofwar.fandom.com/wiki/Miklimunnr",
+          "image_type": "webp"
+        },
+        {
+          "name": "Mist",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/a/ab/Mist.png/revision/latest?cb=20240501094312",
+          "wiki": "https://godofwar.fandom.com/wiki/Mist",
+          "image_type": "webp"
+        },
+        {
+          "name": "Níðhögg",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/0/0c/Nidhogg_God_of_War_Profile.png/revision/latest?cb=20230420104206",
+          "wiki": "https://godofwar.fandom.com/wiki/N%C3%AD%C3%B0h%C3%B6gg",
+          "image_type": "webp"
+        },
+        {
+          "name": "Odin",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/c/c0/Odin_Render.png/revision/latest?cb=20251130123752",
+          "wiki": "https://godofwar.fandom.com/wiki/Odin",
+          "image_type": "webp"
+        },
+        {
+          "name": "Oluf Nautson",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/7/70/Oluf_Nautson.jpg/revision/latest?cb=20231220202845",
+          "wiki": "https://godofwar.fandom.com/wiki/Oluf_Nautson",
+          "image_type": "webp"
+        },
+        {
+          "name": "Ormstunga",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/7/77/Ormstunga.jpg/revision/latest?cb=20240229033714",
+          "wiki": "https://godofwar.fandom.com/wiki/Ormstunga",
+          "image_type": "webp"
+        },
+        {
+          "name": "Sisters of Illska",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/0/0c/V8napyG.png/revision/latest?cb=20230114200443",
+          "wiki": "https://godofwar.fandom.com/wiki/Sisters_of_Illska",
+          "image_type": "webp"
+        },
+        {
+          "name": "Skjóthendi the Unerring",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/1/18/Skjothendi.png/revision/latest?cb=20230323035241",
+          "wiki": "https://godofwar.fandom.com/wiki/Skj%C3%B3thendi_the_Unerring",
+          "image_type": "webp"
+        },
+        {
+          "name": "Slag Horn",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/1/19/Slag_Horn.jpg/revision/latest?cb=20221125105506",
+          "wiki": "https://godofwar.fandom.com/wiki/Slag_Horn",
+          "image_type": "webp"
+        },
+        {
+          "name": "Starólfr the Troublesome",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/6/64/Star%C3%B3lfr.png/revision/latest?cb=20230324002124",
+          "wiki": "https://godofwar.fandom.com/wiki/Star%C3%B3lfr_the_Troublesome",
+          "image_type": "webp"
+        },
+        {
+          "name": "Stinnr & Sterkr",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/5/58/Stinnr_%26_Sterkr.jpg/revision/latest?cb=20230726061628",
+          "wiki": "https://godofwar.fandom.com/wiki/Stinnr_%26_Sterkr",
+          "image_type": "webp"
+        },
+        {
+          "name": "Svipdagr the Cold",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/7/78/Svipdagr.png/revision/latest?cb=20230323034322",
+          "wiki": "https://godofwar.fandom.com/wiki/Svipdagr_the_Cold",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Ash Tyrant",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/4/46/Ashtyr.jpg/revision/latest?cb=20241218174223",
+          "wiki": "https://godofwar.fandom.com/wiki/The_Ash_Tyrant",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Corpse Eater",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/a/a2/FnwLyQQWIAA16Z4.jpeg/revision/latest?cb=20230202211642",
+          "wiki": "https://godofwar.fandom.com/wiki/The_Corpse_Eater",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Crimson Dread",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/1/10/Headft.jpg/revision/latest?cb=20241218174223",
+          "wiki": "https://godofwar.fandom.com/wiki/The_Crimson_Dread",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Everlasting",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/9/98/Evtu.jpg/revision/latest?cb=20241218174221",
+          "wiki": "https://godofwar.fandom.com/wiki/The_Everlasting",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Hateful",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/e/e9/FjeW4LvXkBUEDpo.jpeg/revision/latest?cb=20230128185009",
+          "wiki": "https://godofwar.fandom.com/wiki/The_Hateful",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Huntress",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/e/e0/Flj1T6AXEAcYf40.jpeg/revision/latest?cb=20230106140254",
+          "wiki": "https://godofwar.fandom.com/wiki/The_Huntress",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Maven",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/d/d0/The_Maven_of_the_Alfheim_Library.jpg/revision/latest?cb=20251115075936",
+          "wiki": "https://godofwar.fandom.com/wiki/The_Maven",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Pale One",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/6/6d/ThePaleOne.png/revision/latest?cb=20240125195802",
+          "wiki": "https://godofwar.fandom.com/wiki/The_Pale_One",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Raven Keeper",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/d/d0/20240402_004636.png/revision/latest?cb=20240402053823",
+          "wiki": "https://godofwar.fandom.com/wiki/The_Raven_Keeper",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Untamed Fury",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/8/81/The_Untamed_Fury.png/revision/latest?cb=20251007061616",
+          "wiki": "https://godofwar.fandom.com/wiki/The_Untamed_Fury",
+          "image_type": "webp"
+        },
+        {
+          "name": "Thor",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/e/e9/Capture_d%E2%80%99%C3%A9cran_2023-01-26_%C3%A0_20.45.43.png/revision/latest?cb=20230127102918",
+          "wiki": "https://godofwar.fandom.com/wiki/Thor",
+          "image_type": "webp"
+        },
+        {
+          "name": "Vali The Oath Guard",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/f/fb/Vali_the_Oath_Guard_.jpg/revision/latest?cb=20230417024223",
+          "wiki": "https://godofwar.fandom.com/wiki/Vali_The_Oath_Guard",
+          "image_type": "webp"
+        },
+        {
+          "name": "Vísi Haglkorn",
+          "image": "https://static.wikia.nocookie.net/godofwar/images/8/8c/V%C3%ADsi_Haglkorn.jpg/revision/latest?cb=20221128022705",
+          "wiki": "https://godofwar.fandom.com/wiki/V%C3%ADsi_Haglkorn",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "hyper-light-drifter",
+      "name": "Hyper Light Drifter",
+      "source": "https://hyperlightdrifter.fandom.com",
+      "bosses": [
+        {
+          "name": "Alizon",
+          "image": "https://static.wikia.nocookie.net/hyperlightdrifter/images/2/2b/Alizon.jpg/revision/latest?cb=20131001201643",
+          "wiki": "https://hyperlightdrifter.fandom.com/wiki/Alizon",
+          "image_type": "webp"
+        },
+        {
+          "name": "Judgement",
+          "image": "https://static.wikia.nocookie.net/hyperlightdrifter/images/9/9f/Judgement.PNG/revision/latest?cb=20160405071545",
+          "wiki": "https://hyperlightdrifter.fandom.com/wiki/Judgement",
+          "image_type": "webp"
+        },
+        {
+          "name": "Rivan The Tamer",
+          "image": "https://static.wikia.nocookie.net/hyperlightdrifter/images/5/54/Rivan.jpg/revision/latest?cb=20130923192116",
+          "wiki": "https://hyperlightdrifter.fandom.com/wiki/Rivan_The_Tamer",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Archer",
+          "image": "https://static.wikia.nocookie.net/hyperlightdrifter/images/8/8c/The_Archer_portrait_enlarged.png/revision/latest?cb=20221203231552",
+          "wiki": "https://hyperlightdrifter.fandom.com/wiki/The_Archer",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Emperor",
+          "image": "https://static.wikia.nocookie.net/hyperlightdrifter/images/b/b0/The_Emperor_portrait_enlarged.png/revision/latest?cb=20221203231752",
+          "wiki": "https://hyperlightdrifter.fandom.com/wiki/The_Emperor",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Hanged Man",
+          "image": "https://static.wikia.nocookie.net/hyperlightdrifter/images/9/97/The_Hanged_Man_Artwork.jpg/revision/latest?cb=20160415165747",
+          "wiki": "https://hyperlightdrifter.fandom.com/wiki/The_Hanged_Man",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Hierophant",
+          "image": "https://static.wikia.nocookie.net/hyperlightdrifter/images/5/5d/The_Hierophant_Artwork.jpg/revision/latest?cb=20160415165342",
+          "wiki": "https://hyperlightdrifter.fandom.com/wiki/The_Hierophant",
+          "image_type": "webp"
+        },
+        {
+          "name": "Tower Archer",
+          "image": "https://static.wikia.nocookie.net/hyperlightdrifter/images/2/2b/Archer_Portrait.png/revision/latest?cb=20160511233136",
+          "wiki": "https://hyperlightdrifter.fandom.com/wiki/Tower_Archer",
+          "image_type": "webp"
+        },
+        {
+          "name": "Xidia",
+          "image": "https://static.wikia.nocookie.net/hyperlightdrifter/images/9/96/Xidia_Portrait.jpg/revision/latest?cb=20160515185332",
+          "wiki": "https://hyperlightdrifter.fandom.com/wiki/Xidia",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "shovel-knight",
+      "name": "Shovel Knight: Shovel of Hope",
+      "source": "https://shovelknight.fandom.com",
+      "bosses": [
+        {
+          "name": "Battletoads",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/f/f2/Battletoads_Promo_Art.png/revision/latest?cb=20171121202605",
+          "wiki": "https://shovelknight.fandom.com/wiki/Battletoads",
+          "image_type": "webp"
+        },
+        {
+          "name": "Baz",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/f/f9/Zubaz.png/revision/latest?cb=20140618161620",
+          "wiki": "https://shovelknight.fandom.com/wiki/Baz",
+          "image_type": "webp"
+        },
+        {
+          "name": "Black Knight",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/d/d9/Black_Knight_Treasure_Trove.png/revision/latest?cb=20180901211329",
+          "wiki": "https://shovelknight.fandom.com/wiki/Black_Knight",
+          "image_type": "webp"
+        },
+        {
+          "name": "King Knight",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/e/e9/KingKnight-grand.png/revision/latest?cb=20170401175730",
+          "wiki": "https://shovelknight.fandom.com/wiki/King_Knight",
+          "image_type": "webp"
+        },
+        {
+          "name": "Kratos",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/2/24/Shovel_Knight_vs._Kratos_Art_Transparent.png/revision/latest?cb=20240429043116",
+          "wiki": "https://shovelknight.fandom.com/wiki/Kratos",
+          "image_type": "webp"
+        },
+        {
+          "name": "Mole Knight",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/a/af/Mole_Knight_Treasure_Trove.png/revision/latest?cb=20180901211712",
+          "wiki": "https://shovelknight.fandom.com/wiki/Mole_Knight",
+          "image_type": "webp"
+        },
+        {
+          "name": "Mr. Hat",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/1/18/Hatknight.png/revision/latest?cb=20140618162920",
+          "wiki": "https://shovelknight.fandom.com/wiki/Mr._Hat",
+          "image_type": "webp"
+        },
+        {
+          "name": "Phantom Striker",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/8/89/Mister_bolt.png/revision/latest?cb=20140618162331",
+          "wiki": "https://shovelknight.fandom.com/wiki/Phantom_Striker",
+          "image_type": "webp"
+        },
+        {
+          "name": "Plague Knight",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/8/81/PlagueKnight.png/revision/latest?cb=20140618060110",
+          "wiki": "https://shovelknight.fandom.com/wiki/Plague_Knight",
+          "image_type": "webp"
+        },
+        {
+          "name": "Polar Knight",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/8/8c/Polar_Knight_Treasure_Trove.png/revision/latest?cb=20180901211742",
+          "wiki": "https://shovelknight.fandom.com/wiki/Polar_Knight",
+          "image_type": "webp"
+        },
+        {
+          "name": "Propeller Knight",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/2/29/Propeller_Knight_Treasure_Trove.png/revision/latest?cb=20180901211840",
+          "wiki": "https://shovelknight.fandom.com/wiki/Propeller_Knight",
+          "image_type": "webp"
+        },
+        {
+          "name": "Reize",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/0/0f/Reize.png/revision/latest?cb=20140618155736",
+          "wiki": "https://shovelknight.fandom.com/wiki/Reize",
+          "image_type": "webp"
+        },
+        {
+          "name": "Remnant of Fate",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/8/84/GigaEnchantress.gif/revision/latest?cb=20191130203906",
+          "wiki": "https://shovelknight.fandom.com/wiki/Remnant_of_Fate",
+          "image_type": "webp"
+        },
+        {
+          "name": "Specter Knight",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/2/25/Specter_Knight_Treasure_Trove.png/revision/latest?cb=20180901211532",
+          "wiki": "https://shovelknight.fandom.com/wiki/Specter_Knight",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Big Creep",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/6/60/BigGhost.gif/revision/latest?cb=20220822164345",
+          "wiki": "https://shovelknight.fandom.com/wiki/The_Big_Creep",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Enchantress",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/9/99/Enchantress.png/revision/latest?cb=20170401155902",
+          "wiki": "https://shovelknight.fandom.com/wiki/The_Enchantress",
+          "image_type": "webp"
+        },
+        {
+          "name": "Tinker Knight",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/f/fb/Tinker_Knight_Treasure_Trove.png/revision/latest?cb=20180901211816",
+          "wiki": "https://shovelknight.fandom.com/wiki/Tinker_Knight",
+          "image_type": "webp"
+        },
+        {
+          "name": "Treasure Knight",
+          "image": "https://static.wikia.nocookie.net/shovelknight/images/5/5b/Treasure_Knight_Treasure_Trove.png/revision/latest?cb=20180901211652",
+          "wiki": "https://shovelknight.fandom.com/wiki/Treasure_Knight",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "undertale",
+      "name": "Undertale",
+      "source": "https://undertale.fandom.com",
+      "bosses": [
+        {
+          "name": "Asgore Dreemurr",
+          "image": "https://static.wikia.nocookie.net/undertale/images/f/f1/Asgore_Dreemurr_battle.png/revision/latest?cb=20151228183442",
+          "wiki": "https://undertale.fandom.com/wiki/Asgore_Dreemurr",
+          "image_type": "webp"
+        },
+        {
+          "name": "Asriel Dreemurr",
+          "image": "https://static.wikia.nocookie.net/undertale/images/d/dd/Asriel_Dreemurr_battle_God_of_Hyperdeath.png/revision/latest?cb=20161026202641",
+          "wiki": "https://undertale.fandom.com/wiki/Asriel_Dreemurr",
+          "image_type": "webp"
+        },
+        {
+          "name": "Dogamy and Dogaressa",
+          "image": "https://static.wikia.nocookie.net/undertale/images/4/44/Dogi_battle.gif/revision/latest?cb=20151205031132",
+          "wiki": "https://undertale.fandom.com/wiki/Dogamy_and_Dogaressa",
+          "image_type": "webp"
+        },
+        {
+          "name": "Doggo",
+          "image": "https://static.wikia.nocookie.net/undertale/images/1/12/Doggo_battle_idle.gif/revision/latest?cb=20151202211704",
+          "wiki": "https://undertale.fandom.com/wiki/Doggo",
+          "image_type": "webp"
+        },
+        {
+          "name": "Endogeny",
+          "image": "https://static.wikia.nocookie.net/undertale/images/f/fd/Endogeny_battle_idle.gif/revision/latest?cb=20160109231850",
+          "wiki": "https://undertale.fandom.com/wiki/Endogeny",
+          "image_type": "webp"
+        },
+        {
+          "name": "Glyde",
+          "image": "https://static.wikia.nocookie.net/undertale/images/8/8e/Glyde_battle_idle.gif/revision/latest?cb=20151207003606",
+          "wiki": "https://undertale.fandom.com/wiki/Glyde",
+          "image_type": "webp"
+        },
+        {
+          "name": "Greater Dog",
+          "image": "https://static.wikia.nocookie.net/undertale/images/7/7f/Greater_Dog_battle.png/revision/latest?cb=20160206211253",
+          "wiki": "https://undertale.fandom.com/wiki/Greater_Dog",
+          "image_type": "webp"
+        },
+        {
+          "name": "Lemon Bread",
+          "image": "https://static.wikia.nocookie.net/undertale/images/e/e2/Lemon_Bread_battle.gif/revision/latest?cb=20151213031316",
+          "wiki": "https://undertale.fandom.com/wiki/Lemon_Bread",
+          "image_type": "webp"
+        },
+        {
+          "name": "Lesser Dog",
+          "image": "https://static.wikia.nocookie.net/undertale/images/7/71/Lesser_Dog_tarot.png/revision/latest?cb=20160604020941",
+          "wiki": "https://undertale.fandom.com/wiki/Lesser_Dog",
+          "image_type": "webp"
+        },
+        {
+          "name": "Mad Dummy",
+          "image": "https://static.wikia.nocookie.net/undertale/images/5/50/Mad_Dummy_battle.gif/revision/latest?cb=20151122074929",
+          "wiki": "https://undertale.fandom.com/wiki/Mad_Dummy",
+          "image_type": "webp"
+        },
+        {
+          "name": "Mad Mew Mew",
+          "image": "https://static.wikia.nocookie.net/undertale/images/c/c1/Mad_Mew_Mew_battle.gif/revision/latest?cb=20200522192549",
+          "wiki": "https://undertale.fandom.com/wiki/Mad_Mew_Mew",
+          "image_type": "webp"
+        },
+        {
+          "name": "Memoryhead",
+          "image": "https://static.wikia.nocookie.net/undertale/images/c/cd/Memoryhead_attack.gif/revision/latest?cb=20160217145911",
+          "wiki": "https://undertale.fandom.com/wiki/Memoryhead",
+          "image_type": "webp"
+        },
+        {
+          "name": "Mettaton",
+          "image": "https://static.wikia.nocookie.net/undertale/images/5/50/Mettaton_battle_box.gif/revision/latest?cb=20151111052225",
+          "wiki": "https://undertale.fandom.com/wiki/Mettaton",
+          "image_type": "webp"
+        },
+        {
+          "name": "Muffet",
+          "image": "https://static.wikia.nocookie.net/undertale/images/c/c3/Muffet_battle_idle.gif/revision/latest?cb=20151209030641",
+          "wiki": "https://undertale.fandom.com/wiki/Muffet",
+          "image_type": "webp"
+        },
+        {
+          "name": "Napstablook",
+          "image": "https://static.wikia.nocookie.net/undertale/images/a/a0/Napstablook_tarot.png/revision/latest?cb=20160422234911",
+          "wiki": "https://undertale.fandom.com/wiki/Napstablook",
+          "image_type": "webp"
+        },
+        {
+          "name": "Omega Flowey",
+          "image": "https://static.wikia.nocookie.net/undertale/images/d/d8/Photoshop_Flowey_battle_static.png/revision/latest?cb=20151226194947",
+          "wiki": "https://undertale.fandom.com/wiki/Omega_Flowey",
+          "image_type": "webp"
+        },
+        {
+          "name": "Papyrus",
+          "image": "https://static.wikia.nocookie.net/undertale/images/e/ed/Papyrus_battle.png/revision/latest?cb=20181111152827",
+          "wiki": "https://undertale.fandom.com/wiki/Papyrus",
+          "image_type": "webp"
+        },
+        {
+          "name": "Reaper Bird",
+          "image": "https://static.wikia.nocookie.net/undertale/images/9/98/Reaper_Bird_battle.gif/revision/latest?cb=20151123003441",
+          "wiki": "https://undertale.fandom.com/wiki/Reaper_Bird",
+          "image_type": "webp"
+        },
+        {
+          "name": "Royal Guards",
+          "image": "https://static.wikia.nocookie.net/undertale/images/3/3b/Royal_Guards_battle.png/revision/latest?cb=20201117002755",
+          "wiki": "https://undertale.fandom.com/wiki/Royal_Guards",
+          "image_type": "webp"
+        },
+        {
+          "name": "Sans",
+          "image": "https://static.wikia.nocookie.net/undertale/images/9/97/Sans_artwork_Steam_card.jpg/revision/latest?cb=20160310171514",
+          "wiki": "https://undertale.fandom.com/wiki/Sans",
+          "image_type": "webp"
+        },
+        {
+          "name": "Shyren",
+          "image": "https://static.wikia.nocookie.net/undertale/images/3/39/Shyren_battle_agent.png/revision/latest?cb=20151107044755",
+          "wiki": "https://undertale.fandom.com/wiki/Shyren",
+          "image_type": "webp"
+        },
+        {
+          "name": "Snowdrake's Mother",
+          "image": "https://static.wikia.nocookie.net/undertale/images/8/8f/Snowdrake%27s_Mother_battle.gif/revision/latest?cb=20220721095558",
+          "wiki": "https://undertale.fandom.com/wiki/Snowdrake%27s_Mother",
+          "image_type": "webp"
+        },
+        {
+          "name": "So Sorry",
+          "image": "https://static.wikia.nocookie.net/undertale/images/3/3a/So_Sorry_battle.gif/revision/latest?cb=20160731101657",
+          "wiki": "https://undertale.fandom.com/wiki/So_Sorry",
+          "image_type": "webp"
+        },
+        {
+          "name": "Toriel",
+          "image": "https://static.wikia.nocookie.net/undertale/images/f/f3/Toriel_battle.png/revision/latest?cb=20250731154745",
+          "wiki": "https://undertale.fandom.com/wiki/Toriel",
+          "image_type": "webp"
+        },
+        {
+          "name": "Undyne",
+          "image": "https://static.wikia.nocookie.net/undertale/images/0/00/Undyne_battle_armor.gif/revision/latest?cb=20151206073203",
+          "wiki": "https://undertale.fandom.com/wiki/Undyne",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "deltarune",
+      "name": "Deltarune",
+      "source": "https://deltarune.fandom.com",
+      "bosses": [
+        {
+          "name": "Berdly",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/f/f7/Berdly_battle_super_jump.gif/revision/latest?cb=20211002192205",
+          "wiki": "https://deltarune.fandom.com/wiki/Berdly",
+          "image_type": "webp"
+        },
+        {
+          "name": "Flowery",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/3/34/Vs_Flowery.png/revision/latest?cb=20260720232934",
+          "wiki": "https://deltarune.fandom.com/wiki/Flowery",
+          "image_type": "webp"
+        },
+        {
+          "name": "Gerson Boom",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/e/e7/Old_man_Gerson_overworld.png/revision/latest?cb=20250616201110",
+          "wiki": "https://deltarune.fandom.com/wiki/Gerson_Boom",
+          "image_type": "webp"
+        },
+        {
+          "name": "Jevil",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/b/bf/Jevil_battle_hurt.gif/revision/latest?cb=20260821031233",
+          "wiki": "https://deltarune.fandom.com/wiki/Jevil",
+          "image_type": "webp"
+        },
+        {
+          "name": "King",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/4/40/King_battle_idle.gif/revision/latest?cb=20201231205057",
+          "wiki": "https://deltarune.fandom.com/wiki/King",
+          "image_type": "webp"
+        },
+        {
+          "name": "Lancer",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/7/77/B-but_lancer_you%27re_REAL_TO_ME_WAHHH.png/revision/latest?cb=20261123035240",
+          "wiki": "https://deltarune.fandom.com/wiki/Lancer",
+          "image_type": "webp"
+        },
+        {
+          "name": "Mike",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/a/ab/Mikeimpersonators.png/revision/latest?cb=20260628161519",
+          "wiki": "https://deltarune.fandom.com/wiki/Mike",
+          "image_type": "webp"
+        },
+        {
+          "name": "Pink",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/1/1e/Pink_face.gif/revision/latest?cb=20260809042649",
+          "wiki": "https://deltarune.fandom.com/wiki/Pink",
+          "image_type": "webp"
+        },
+        {
+          "name": "Queen",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/b/b4/Queen_battle.gif/revision/latest?cb=20210918235512",
+          "wiki": "https://deltarune.fandom.com/wiki/Queen",
+          "image_type": "webp"
+        },
+        {
+          "name": "Roaring Knight",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/7/7b/TheRoaringKnightDeltarune.webp/revision/latest?cb=20250611162608",
+          "wiki": "https://deltarune.fandom.com/wiki/Roaring_Knight",
+          "image_type": "webp"
+        },
+        {
+          "name": "Rouxls Kaard",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/c/c3/Rouxls_Kaard_face_shop.gif/revision/latest?cb=20181107174724",
+          "wiki": "https://deltarune.fandom.com/wiki/Rouxls_Kaard",
+          "image_type": "webp"
+        },
+        {
+          "name": "Shadow Mantle Holder",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/5/5d/ERAM_Encounter.png/revision/latest?cb=20261008225300",
+          "wiki": "https://deltarune.fandom.com/wiki/Shadow_Mantle_Holder",
+          "image_type": "webp"
+        },
+        {
+          "name": "Spamton",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/6/62/Spamton_G._Spamton.png/revision/latest?cb=20260817141142",
+          "wiki": "https://deltarune.fandom.com/wiki/Spamton",
+          "image_type": "webp"
+        },
+        {
+          "name": "Susie",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/5/55/Susie_battle_attack.gif/revision/latest?cb=20211104140910",
+          "wiki": "https://deltarune.fandom.com/wiki/Susie",
+          "image_type": "webp"
+        },
+        {
+          "name": "Sweet Cap'n Cakes",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/1/1a/Sweet_Cap%27n_Cakes_face.gif/revision/latest?cb=20211124065638",
+          "wiki": "https://deltarune.fandom.com/wiki/Sweet_Cap%27n_Cakes",
+          "image_type": "webp"
+        },
+        {
+          "name": "Tenna",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/e/e4/Tenna_battle.gif/revision/latest?cb=20250718080332",
+          "wiki": "https://deltarune.fandom.com/wiki/Tenna",
+          "image_type": "webp"
+        },
+        {
+          "name": "Titan",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/4/43/Titan_Battle_Idle.gif/revision/latest?cb=20250620003105",
+          "wiki": "https://deltarune.fandom.com/wiki/Titan",
+          "image_type": "webp"
+        },
+        {
+          "name": "Trashy Trio",
+          "image": "https://static.wikia.nocookie.net/deltarune/images/5/57/20260716094611_2.jpg/revision/latest?cb=20260716154929",
+          "wiki": "https://deltarune.fandom.com/wiki/Trashy_Trio",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "cult-of-the-lamb",
+      "name": "Cult of the Lamb",
+      "source": "https://cult-of-the-lamb.fandom.com",
+      "bosses": [
+        {
+          "name": "Abas",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/e/ef/Abas_Default_Idle.gif/revision/latest?cb=20260321210927",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Abas",
+          "image_type": "webp"
+        },
+        {
+          "name": "Amdusias",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/c/c3/AmdusiasBossAnimation.gif/revision/latest?cb=20260617012435",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Amdusias",
+          "image_type": "webp"
+        },
+        {
+          "name": "Asbeel",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/df/MoutHead.skel-Boss-idle.gif/revision/latest?cb=20260321225015",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Asbeel",
+          "image_type": "webp"
+        },
+        {
+          "name": "Aym",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/f/f5/Aym-idle.gif/revision/latest?cb=20221120125741",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Aym",
+          "image_type": "webp"
+        },
+        {
+          "name": "Baal",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/1d/Baal-idle.gif/revision/latest?cb=20221120125101",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Baal",
+          "image_type": "gif"
+        },
+        {
+          "name": "Baalzebub",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/3/3b/BaalzebubBoss.gif/revision/latest?cb=20221212195846",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Baalzebub",
+          "image_type": "webp"
+        },
+        {
+          "name": "Barbatos",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/2/25/BarbatosBossAnimation.gif/revision/latest?cb=20221212194935",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Barbatos",
+          "image_type": "webp"
+        },
+        {
+          "name": "Brogy",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/87/DoubleWolf_Short.skel-base-idle.gif/revision/latest?cb=20260411171224",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Brogy",
+          "image_type": "webp"
+        },
+        {
+          "name": "Dorry",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/3/32/DoubleWolfLong_base_idle.gif/revision/latest?cb=20260411185421",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Dorry",
+          "image_type": "gif"
+        },
+        {
+          "name": "Eidon",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/74/Eidon_Wolf_Berserk_idle.gif/revision/latest?cb=20260408212813",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Eidon",
+          "image_type": "webp"
+        },
+        {
+          "name": "Eleleth",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/05/Pet_Guardian_skel-Miniboss-idle.gif/revision/latest?cb=20260321230250",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Eleleth",
+          "image_type": "gif"
+        },
+        {
+          "name": "Eligos",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/76/EligosBoss.gif/revision/latest?cb=20221205222932",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Eligos",
+          "image_type": "webp"
+        },
+        {
+          "name": "Festor",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/5/5c/Festor_Axe_Boss_idle.gif/revision/latest?cb=20260407015341",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Festor",
+          "image_type": "webp"
+        },
+        {
+          "name": "Focalor",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/6/67/FocalorBossAnimation.gif/revision/latest?cb=20221212201140",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Focalor",
+          "image_type": "gif"
+        },
+        {
+          "name": "Gorgo",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/e/ee/Gorgo_Idle_Animation.gif/revision/latest?cb=20260407005545",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Gorgo",
+          "image_type": "webp"
+        },
+        {
+          "name": "Gusion",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/93/GusionBossAnimation.gif/revision/latest?cb=20221212195235",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Gusion",
+          "image_type": "webp"
+        },
+        {
+          "name": "Haborym",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/e/ea/HaborymBoss.gif/revision/latest?cb=20221205223437",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Haborym",
+          "image_type": "webp"
+        },
+        {
+          "name": "Hauras",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/1a/HaurusBoss.gif/revision/latest?cb=20221212200613",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Hauras",
+          "image_type": "webp"
+        },
+        {
+          "name": "Heket",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/15/Heket-animation.gif/revision/latest?cb=20221219132623",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Heket",
+          "image_type": "webp"
+        },
+        {
+          "name": "Kallamar",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/14/Kallamar-animation.gif/revision/latest?cb=20221219132812",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Kallamar",
+          "image_type": "webp"
+        },
+        {
+          "name": "Leshy",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/17/Leshy-animation.gif/revision/latest?cb=20221219132350",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Leshy",
+          "image_type": "gif"
+        },
+        {
+          "name": "Marchosias",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/c/cf/WolfCultLeader_1_idle.gif/revision/latest?cb=20260127113621",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Marchosias",
+          "image_type": "webp"
+        },
+        {
+          "name": "Mestor",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/1/10/Mestor_Sword_Boss_idle.gif/revision/latest?cb=20260407014111",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Mestor",
+          "image_type": "webp"
+        },
+        {
+          "name": "Narinder",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/c/c6/Narinder_idle.gif/revision/latest?cb=20221120012756",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Narinder",
+          "image_type": "gif"
+        },
+        {
+          "name": "Nestor",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/4/4a/Nestor_Staff_Boss_idle.gif/revision/latest?cb=20260407014529",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Nestor",
+          "image_type": "webp"
+        },
+        {
+          "name": "Ophans",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/3/36/Jailer.skel-king-idle.gif/revision/latest?cb=20260325223840",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Ophans",
+          "image_type": "webp"
+        },
+        {
+          "name": "Poyel",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/5/55/Lambking_skel-idle.gif/revision/latest?cb=20260321205011",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Poyel",
+          "image_type": "webp"
+        },
+        {
+          "name": "Rakshasa",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/5/5b/Rakshasa-animation.gif/revision/latest?cb=20221120140101",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Rakshasa",
+          "image_type": "gif"
+        },
+        {
+          "name": "Saleos",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/e/ea/SaleosBoss.gif/revision/latest?cb=20221205223204",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Saleos",
+          "image_type": "webp"
+        },
+        {
+          "name": "Shamura",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/4/46/Shamura-animation.gif/revision/latest?cb=20221219234142",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Shamura",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Executioner",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/85/Brute_skel-Executioner-idle.gif/revision/latest?cb=20260326035531",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/The_Executioner",
+          "image_type": "webp"
+        },
+        {
+          "name": "Thoas",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/77/OoglerMage_Thoas_idle.gif/revision/latest?cb=20260407010024",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Thoas",
+          "image_type": "gif"
+        },
+        {
+          "name": "Valefar",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/0a/ValefarBossAnimation.gif/revision/latest?cb=20260614180512",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Valefar",
+          "image_type": "webp"
+        },
+        {
+          "name": "Vephar",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/d/d2/Millipede.skel-MILLIPEDE_BOSS_BODY_4_2-transform.gif/revision/latest?cb=20260406235203",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Vephar",
+          "image_type": "webp"
+        },
+        {
+          "name": "Witness Agares",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/a/aa/AgaresBoss.gif/revision/latest?cb=20221205210946",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Witness_Agares",
+          "image_type": "webp"
+        },
+        {
+          "name": "Witness Allocer",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/8/85/AllocerBoss.gif/revision/latest?cb=20221205221200",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Witness_Allocer",
+          "image_type": "webp"
+        },
+        {
+          "name": "Witness Astaroth",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/06/AstarothBoss.gif/revision/latest?cb=20221205221447",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Witness_Astaroth",
+          "image_type": "webp"
+        },
+        {
+          "name": "Witness Bathin",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/5/5a/WitnessBathin.gif/revision/latest?cb=20221205210107",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Witness_Bathin",
+          "image_type": "webp"
+        },
+        {
+          "name": "Witness Ipos",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/6/64/Beholder_Dungeon5_animation.gif/revision/latest?cb=20260307194200",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Witness_Ipos",
+          "image_type": "webp"
+        },
+        {
+          "name": "Witness Mammon",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/9/97/Beholder_Dungeon6_animation.gif/revision/latest?cb=20260307194217",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Witness_Mammon",
+          "image_type": "webp"
+        },
+        {
+          "name": "Yngya",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/0/08/HolyYngya_idle.gif/revision/latest?cb=20260127112242",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Yngya",
+          "image_type": "gif"
+        },
+        {
+          "name": "Zepar",
+          "image": "https://static.wikia.nocookie.net/cult-of-the-lamb/images/7/79/ZeparBoss.gif/revision/latest?cb=20221205222552",
+          "wiki": "https://cult-of-the-lamb.fandom.com/wiki/Zepar",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "lords-of-the-fallen",
+      "name": "Lords of the Fallen (2023)",
+      "source": "https://lordsofthefallen.fandom.com",
+      "bosses": [
+        {
+          "name": "Abbess Ursula",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/3/34/Abbess.jpeg/revision/latest?cb=20251116113011",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Abbess_Ursula",
+          "image_type": "webp"
+        },
+        {
+          "name": "Adyr",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/8/80/Adyr.jpg/revision/latest?cb=20240514123909",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Adyr",
+          "image_type": "webp"
+        },
+        {
+          "name": "Blessed Carrion Knight Sanisho",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/1/12/Sanisho.webp/revision/latest?cb=20251116112453",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Blessed_Carrion_Knight_Sanisho",
+          "image_type": "webp"
+        },
+        {
+          "name": "Elianne the Starved",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/6/6d/Elianne.jpg/revision/latest?cb=20251116120047",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Elianne_the_Starved",
+          "image_type": "webp"
+        },
+        {
+          "name": "Gentle Gaverus, Mistress of Hounds",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/0/0b/Gaverus.jpg/revision/latest?cb=20251115195132",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Gentle_Gaverus,_Mistress_of_Hounds",
+          "image_type": "webp"
+        },
+        {
+          "name": "Harrower Dervla, the Pledged Knight and the Unbroken Promise",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/1/18/Dervla.jpg/revision/latest?cb=20251116111410",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Harrower_Dervla,_the_Pledged_Knight_and_the_Unbroken_Promise",
+          "image_type": "webp"
+        },
+        {
+          "name": "Holy Bulwark Otto",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/f/f6/Otto.jpg/revision/latest?cb=20251115192938",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Holy_Bulwark_Otto",
+          "image_type": "webp"
+        },
+        {
+          "name": "Infernal Enchantress / Damarose the Marked",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/6/65/Damarose.jpeg/revision/latest?cb=20251115200902",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Infernal_Enchantress_/_Damarose_the_Marked",
+          "image_type": "webp"
+        },
+        {
+          "name": "Judge Cleric, the Radiant Sentinel",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/f/f2/Judge_cleric.jpg/revision/latest?cb=20251116114156",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Judge_Cleric,_the_Radiant_Sentinel",
+          "image_type": "webp"
+        },
+        {
+          "name": "Kinrangr Guardian Folard",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/b/bf/Folard.jpg/revision/latest?cb=20251116110347",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Kinrangr_Guardian_Folard",
+          "image_type": "webp"
+        },
+        {
+          "name": "Pieta, She of Blessed Renewal",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/9/94/Pieta-1-npc-lords-of-the-fallen-wiki-guide-300px-min.webp/revision/latest?cb=20250526123710",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Pieta,_She_of_Blessed_Renewal",
+          "image_type": "webp"
+        },
+        {
+          "name": "Raptorous Huntress of the Dusk / Lirenne",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/1/18/Lirenne.jpg/revision/latest?cb=20251116113430",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Raptorous_Huntress_of_the_Dusk_/_Lirenne",
+          "image_type": "webp"
+        },
+        {
+          "name": "Ruiner",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/4/48/Ruiner.jpg/revision/latest?cb=20251115200000",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Ruiner",
+          "image_type": "webp"
+        },
+        {
+          "name": "Scourged Sister Delyth",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/6/67/Delyth.jpg/revision/latest?cb=20251115194720",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Scourged_Sister_Delyth",
+          "image_type": "webp"
+        },
+        {
+          "name": "Skinstealer",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/c/cf/Skinstealer.jpg/revision/latest?cb=20251116105808",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Skinstealer",
+          "image_type": "webp"
+        },
+        {
+          "name": "Spurned Progeny",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/5/51/Progeny.jpg/revision/latest?cb=20251115201745",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Spurned_Progeny",
+          "image_type": "webp"
+        },
+        {
+          "name": "Tancred, Master of Castigations and Reinhold the Immured",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/3/37/Tancred2.jpg/revision/latest?cb=20260810113414",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/Tancred,_Master_of_Castigations_and_Reinhold_the_Immured",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Congregator of Flesh",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/d/d3/Congregator.jpg/revision/latest?cb=20251115195616",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/The_Congregator_of_Flesh",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Hushed Saint",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/0/08/Hushed_Saint.jpeg/revision/latest?cb=20260618195057",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/The_Hushed_Saint",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Iron Wayfarer",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/2/24/Wayfarer.jpg/revision/latest?cb=20251116115015",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/The_Iron_Wayfarer",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Lightreaper",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/8/80/Lightreaper.jpg/revision/latest?cb=20251115193733",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/The_Lightreaper",
+          "image_type": "webp"
+        },
+        {
+          "name": "The Sundered Monarch",
+          "image": "https://static.wikia.nocookie.net/lordsofthefallen/images/2/26/Monarch.jpg/revision/latest?cb=20251116115601",
+          "wiki": "https://lordsofthefallen.fandom.com/wiki/The_Sundered_Monarch",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "ender-lilies",
+      "name": "Ender Lilies",
+      "source": "https://enderlilies.fandom.com",
+      "bosses": [
+        {
+          "name": "Blighted Lord",
+          "image": "https://static.wikia.nocookie.net/enderlilies/images/7/74/Blighted_Lord.png/revision/latest?cb=20260315130540",
+          "wiki": "https://ender.fandom.com/wiki/Blighted_Lord",
+          "image_type": "webp"
+        },
+        {
+          "name": "Eleine",
+          "image": "https://static.wikia.nocookie.net/enderlilies/images/9/97/Dark_Witch_Eleine.png/revision/latest?cb=20210621191321",
+          "wiki": "https://ender.fandom.com/wiki/Eleine",
+          "image_type": "webp"
+        },
+        {
+          "name": "Faden",
+          "image": "https://static.wikia.nocookie.net/enderlilies/images/0/05/Faden.png/revision/latest?cb=20261007002159",
+          "wiki": "https://ender.fandom.com/wiki/Faden",
+          "image_type": "webp"
+        },
+        {
+          "name": "Gerrod",
+          "image": "https://static.wikia.nocookie.net/enderlilies/images/9/9c/Gerrod%2C_the_Elder_Warrior.png/revision/latest?cb=20210621191328",
+          "wiki": "https://ender.fandom.com/wiki/Gerrod",
+          "image_type": "webp"
+        },
+        {
+          "name": "Hoenir",
+          "image": "https://static.wikia.nocookie.net/enderlilies/images/5/57/Hoenir%2C_Keeper_of_the_Abyss.png/revision/latest?cb=20210621191337",
+          "wiki": "https://ender.fandom.com/wiki/Hoenir",
+          "image_type": "webp"
+        },
+        {
+          "name": "Julius",
+          "image": "https://static.wikia.nocookie.net/enderlilies/images/a/a7/Knight_Captain_Julius.png/revision/latest?cb=20210621191341",
+          "wiki": "https://ender.fandom.com/wiki/Julius",
+          "image_type": "webp"
+        },
+        {
+          "name": "Miriel",
+          "image": "https://static.wikia.nocookie.net/enderlilies/images/b/b7/Miriel.png/revision/latest?cb=20260317191757",
+          "wiki": "https://ender.fandom.com/wiki/Miriel",
+          "image_type": "webp"
+        },
+        {
+          "name": "Siegrid",
+          "image": "https://static.wikia.nocookie.net/enderlilies/images/8/85/Guardian_Siegrid.png/revision/latest?cb=20210621191331",
+          "wiki": "https://ender.fandom.com/wiki/Siegrid",
+          "image_type": "webp"
+        },
+        {
+          "name": "Silva",
+          "image": "https://static.wikia.nocookie.net/enderlilies/images/2/20/Guardian_Silva.png/revision/latest?cb=20210621191334",
+          "wiki": "https://ender.fandom.com/wiki/Silva",
+          "image_type": "webp"
+        },
+        {
+          "name": "Ulv",
+          "image": "https://static.wikia.nocookie.net/enderlilies/images/c/c2/Ulv.png/revision/latest?cb=20221213010027",
+          "wiki": "https://ender.fandom.com/wiki/Ulv",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "metroid-dread",
+      "name": "Metroid Dread",
+      "source": "https://metroid.fandom.com",
+      "bosses": [
+        {
+          "name": "Chozo Soldier",
+          "image": "https://static.wikia.nocookie.net/metroid/images/b/b3/M5_art_Chozo_Soldiers.png/revision/latest?cb=20210910131550",
+          "wiki": "https://metroid.fandom.com/wiki/Chozo_Soldier",
+          "image_type": "webp"
+        },
+        {
+          "name": "Corpius",
+          "image": "https://static.wikia.nocookie.net/metroid/images/5/5b/Corpious_roaring.png/revision/latest?cb=20210618062306",
+          "wiki": "https://metroid.fandom.com/wiki/Corpius",
+          "image_type": "webp"
+        },
+        {
+          "name": "Drogyga",
+          "image": "https://static.wikia.nocookie.net/metroid/images/e/e5/Drogyga%27s_eye_exposed.png/revision/latest?cb=20211010172347",
+          "wiki": "https://metroid.fandom.com/wiki/Drogyga",
+          "image_type": "webp"
+        },
+        {
+          "name": "Escue",
+          "image": "https://static.wikia.nocookie.net/metroid/images/a/a0/MD_Escue_Art.png/revision/latest?cb=20250406193349",
+          "wiki": "https://metroid.fandom.com/wiki/Escue",
+          "image_type": "webp"
+        },
+        {
+          "name": "Experiment No. Z-57",
+          "image": "https://static.wikia.nocookie.net/metroid/images/4/4f/MD_Experiment_No_Z-57_Roar.jpg/revision/latest?cb=20211123212439",
+          "wiki": "https://metroid.fandom.com/wiki/Experiment_No._Z-57",
+          "image_type": "webp"
+        },
+        {
+          "name": "Golzuna",
+          "image": "https://static.wikia.nocookie.net/metroid/images/5/5b/MD_Golzuna_Art.png/revision/latest?cb=20250403133134",
+          "wiki": "https://metroid.fandom.com/wiki/Golzuna",
+          "image_type": "webp"
+        },
+        {
+          "name": "Kraid",
+          "image": "https://static.wikia.nocookie.net/metroid/images/8/8c/Kraid_Dread_Large_%28Front%29.png/revision/latest?cb=20230315190241",
+          "wiki": "https://metroid.fandom.com/wiki/Kraid",
+          "image_type": "webp"
+        },
+        {
+          "name": "Raven Beak",
+          "image": "https://static.wikia.nocookie.net/metroid/images/9/90/M5_art_Raven_Beak_01.png/revision/latest?cb=20220423115049",
+          "wiki": "https://metroid.fandom.com/wiki/Raven_Beak",
+          "image_type": "webp"
+        },
+        {
+          "name": "Raven Beak X",
+          "image": "https://static.wikia.nocookie.net/metroid/images/0/01/MD_Raven_Beak_X_without_laser_sight.jpg/revision/latest?cb=20211115022946",
+          "wiki": "https://metroid.fandom.com/wiki/Raven_Beak_X",
+          "image_type": "webp"
+        },
+        {
+          "name": "Robot Chozo Soldier",
+          "image": "https://static.wikia.nocookie.net/metroid/images/d/d9/MD_Robot_Chozo_Soldier_Model.png/revision/latest?cb=20211203025748",
+          "wiki": "https://metroid.fandom.com/wiki/Robot_Chozo_Soldier",
+          "image_type": "webp"
+        }
+      ]
+    },
+    {
+      "slug": "remnant-2",
+      "name": "Remnant 2",
+      "source": "https://remnant2.wiki.gg",
+      "bosses": [
+        {
+          "name": "Abomination",
+          "image": "https://remnant2.wiki.gg/images/Abomination.jpg?fa76b9",
+          "wiki": "https://remnant2.wiki.gg/wiki/Abomination",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Alepsis-Taura",
+          "image": "https://remnant2.wiki.gg/images/Alepsis-Taura_%28boss%29.jpg?ac3577",
+          "wiki": "https://remnant2.wiki.gg/wiki/Alepsis-Taura_(boss)",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Annihilation",
+          "image": "https://remnant2.wiki.gg/images/Annihilation.jpg?26fe6b",
+          "wiki": "https://remnant2.wiki.gg/wiki/Annihilation",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Bloat King",
+          "image": "https://remnant2.wiki.gg/images/Bloat_King.jpg?248d5b",
+          "wiki": "https://remnant2.wiki.gg/wiki/Bloat_King",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Bruin, Blade of the King",
+          "image": "https://remnant2.wiki.gg/images/Bruin%2C_Blade_of_the_King.jpg?f45833",
+          "wiki": "https://remnant2.wiki.gg/wiki/Bruin,_Blade_of_the_King",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Cancer",
+          "image": "https://remnant2.wiki.gg/images/Cancer.jpg?5fdf56",
+          "wiki": "https://remnant2.wiki.gg/wiki/Cancer",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Cinderclad Forge",
+          "image": "https://remnant2.wiki.gg/images/Cinderclad_Forge.jpg?c13fc9",
+          "wiki": "https://remnant2.wiki.gg/wiki/Cinderclad_Forge",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Corrupted Ravager",
+          "image": "https://remnant2.wiki.gg/images/Corrupted_Ravager.jpg?4141a9",
+          "wiki": "https://remnant2.wiki.gg/wiki/Corrupted_Ravager",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Corruptor",
+          "image": "https://remnant2.wiki.gg/images/Corruptor.jpg?c94597",
+          "wiki": "https://remnant2.wiki.gg/wiki/Corruptor",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Gwendil: The Unburnt",
+          "image": "https://remnant2.wiki.gg/images/Gwendil_the_Unburnt.jpg?327e73",
+          "wiki": "https://remnant2.wiki.gg/wiki/Gwendil:_The_Unburnt",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Imposter King",
+          "image": "https://remnant2.wiki.gg/images/Faelin.jpg?57491c",
+          "wiki": "https://remnant2.wiki.gg/wiki/Imposter_King",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Kaeula's Shadow",
+          "image": "https://remnant2.wiki.gg/images/Kaeula%27s_Shadow.jpg?2af906",
+          "wiki": "https://remnant2.wiki.gg/wiki/Kaeula%27s_Shadow",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Labyrinth Sentinel",
+          "image": "https://remnant2.wiki.gg/images/Labyrinth_Sentinel.jpg?a39aae",
+          "wiki": "https://remnant2.wiki.gg/wiki/Labyrinth_Sentinel",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Legion",
+          "image": "https://remnant2.wiki.gg/images/Legion.jpg?2e80ee",
+          "wiki": "https://remnant2.wiki.gg/wiki/Legion",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Lydusa",
+          "image": "https://remnant2.wiki.gg/images/Lydusa.jpg?59ed1c",
+          "wiki": "https://remnant2.wiki.gg/wiki/Lydusa",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Magister Dullain",
+          "image": "https://remnant2.wiki.gg/images/Magister_Dullain.jpg?1c6e0e",
+          "wiki": "https://remnant2.wiki.gg/wiki/Magister_Dullain",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Mother Mind",
+          "image": "https://remnant2.wiki.gg/images/Mother_Mind.jpg?474b6c",
+          "wiki": "https://remnant2.wiki.gg/wiki/Mother_Mind",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "N'Erudian Reaper",
+          "image": "https://remnant2.wiki.gg/images/N%27Erudian_Reaper.jpg?80926f",
+          "wiki": "https://remnant2.wiki.gg/wiki/N%27Erudian_Reaper",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Primogenitor",
+          "image": "https://remnant2.wiki.gg/images/Primogenitor.jpg?76e9a3",
+          "wiki": "https://remnant2.wiki.gg/wiki/Primogenitor",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Root Mantis",
+          "image": "https://remnant2.wiki.gg/images/Root_Mantis_%28Boss%29.jpg?c9b8e8",
+          "wiki": "https://remnant2.wiki.gg/wiki/Root_Mantis_(Boss)",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Sha'Hala",
+          "image": "https://remnant2.wiki.gg/images/Sha%27Hala_Spectral_Guardian_of_N%27Erud.jpg?e51e96",
+          "wiki": "https://remnant2.wiki.gg/wiki/Sha%27Hala",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Shrewd",
+          "image": "https://remnant2.wiki.gg/images/Shrewd.jpg?a3387b",
+          "wiki": "https://remnant2.wiki.gg/wiki/Shrewd",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Tal'Ratha",
+          "image": "https://remnant2.wiki.gg/images/Tal%27Ratha.jpg?a15746",
+          "wiki": "https://remnant2.wiki.gg/wiki/Tal%27Ratha",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "The Amalgam Duo",
+          "image": "https://remnant2.wiki.gg/images/Amalgam_Duo.jpg?c7b319",
+          "wiki": "https://remnant2.wiki.gg/wiki/The_Amalgam_Duo",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "The Astropath",
+          "image": "https://remnant2.wiki.gg/images/The_Astropath.jpg?a576ac",
+          "wiki": "https://remnant2.wiki.gg/wiki/The_Astropath",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "The Custodian's Eye",
+          "image": "https://remnant2.wiki.gg/images/The_Custodian%27s_Eye.jpg?378f16",
+          "wiki": "https://remnant2.wiki.gg/wiki/The_Custodian%27s_Eye",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "The Huntress",
+          "image": "https://remnant2.wiki.gg/images/The_Huntress.jpg?6606b5",
+          "wiki": "https://remnant2.wiki.gg/wiki/The_Huntress",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "The Nightweaver",
+          "image": "https://remnant2.wiki.gg/images/The_Nightweaver.jpg?f2ef5d",
+          "wiki": "https://remnant2.wiki.gg/wiki/The_Nightweaver",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "The One True King",
+          "image": "https://remnant2.wiki.gg/images/The_One_True_King.jpg?b2f224",
+          "wiki": "https://remnant2.wiki.gg/wiki/The_One_True_King",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "The Red Prince",
+          "image": "https://remnant2.wiki.gg/images/The_Red_Prince.jpg?5d6f18",
+          "wiki": "https://remnant2.wiki.gg/wiki/The_Red_Prince",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "The Stonewarden",
+          "image": "https://remnant2.wiki.gg/images/The_Stonewarden.jpg?34894c",
+          "wiki": "https://remnant2.wiki.gg/wiki/The_Stonewarden",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "The Sunken Witch",
+          "image": "https://remnant2.wiki.gg/images/Sunken_Witch.jpg?4755c0",
+          "wiki": "https://remnant2.wiki.gg/wiki/The_Sunken_Witch",
+          "image_type": "jpeg"
+        },
+        {
+          "name": "Venom",
+          "image": "https://remnant2.wiki.gg/images/Venom.jpg?3b486f",
+          "wiki": "https://remnant2.wiki.gg/wiki/Venom",
+          "image_type": "jpeg"
+        }
+      ]
     }
   ]
 }
